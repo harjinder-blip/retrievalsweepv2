@@ -1,0 +1,1869 @@
+{
+  "pulled_at": "2026-04-12T19:09:46.997164+00:00",
+  "scope": "Oakville Ontario Canada",
+  "radius_meters": 8000,
+  "total_before_exclusions": 129,
+  "total_after_exclusions": 128,
+  "excluded": [
+    "APT Injection Training",
+    "Green Tea With Me Esthetics",
+    "Leela Eco Spa - Oakville",
+    "Kefi Wellness Centre",
+    "Holistic Med Group",
+    "Monterella Boutique & Spa"
+  ],
+  "entities": [
+    {
+      "place_id": "ChIJdwTFgMtfK4gRllwJbC5ybAQ",
+      "name": "Fyxson Medical Aesthetics",
+      "vicinity": "2578 Bristol Cir Unit 16, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 168,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic",
+        "cosmetic clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Fyxson"
+    },
+    {
+      "place_id": "ChIJf3zrXPJDK4gR9Yl6mcHwOTA",
+      "name": "Hebe Beauty Bar",
+      "vicinity": "216 Oak Park Blvd Unit 109, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 297,
+      "found_via": [
+        "medical spa",
+        "laser clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Hebe"
+    },
+    {
+      "place_id": "ChIJq6qzyY1cK4gRoHgm1jk2Xnc",
+      "name": "The Aesthetic Haus",
+      "vicinity": "2061 Cornwall Rd unit 1, Oakville",
+      "rating": 5,
+      "user_ratings_total": 116,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic",
+        "cosmetic clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Aesthetic Haus"
+    },
+    {
+      "place_id": "ChIJryGgjv1hK4gRTHHayZNb-V4",
+      "name": "SOL Skin Esthetics Spa - Oakville",
+      "vicinity": "349 Lakeshore Rd E, Oakville",
+      "rating": 4.8,
+      "user_ratings_total": 141,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic",
+        "laser clinic",
+        "skin care clinic"
+      ],
+      "short_name": "SOL"
+    },
+    {
+      "place_id": "ChIJTRsjke9lK4gRWr6BQMJO1-g",
+      "name": "Retreat Skin & Body Clinic",
+      "vicinity": "256 Church St, Oakville",
+      "rating": 4.5,
+      "user_ratings_total": 60,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Retreat"
+    },
+    {
+      "place_id": "ChIJpxQdvStnK4gR974wTLBeDPs",
+      "name": "the pür glow Medical Spa",
+      "vicinity": "2460 Neyagawa Blvd, Oakville",
+      "rating": 5,
+      "user_ratings_total": 150,
+      "found_via": [
+        "medical spa",
+        "cosmetic clinic",
+        "beauty clinic"
+      ],
+      "short_name": "pür"
+    },
+    {
+      "place_id": "ChIJFwTkJnBeK4gRPFzbWtJHf6M",
+      "name": "TS Skin Clinic & Wellness",
+      "vicinity": "2578 Bristol Cir #10, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 137,
+      "found_via": [
+        "medical spa",
+        "cosmetic clinic",
+        "laser clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "TS"
+    },
+    {
+      "place_id": "ChIJbw5YJntDK4gRrH0sYL65VaQ",
+      "name": "Lax Lab Med • Injectables - PRP - Botox - Dermal Filler",
+      "vicinity": "216 Oak Park Blvd Unit 110, Oakville",
+      "rating": 5,
+      "user_ratings_total": 77,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic",
+        "cosmetic clinic"
+      ],
+      "short_name": "Lax Lab"
+    },
+    {
+      "place_id": "ChIJO0WDgohDK4gRh_HBqEMKG3o",
+      "name": "Skin Desire Studio & Spa",
+      "vicinity": "3525 Odyssey Dr Unit# 48, Mississauga",
+      "rating": 4.9,
+      "user_ratings_total": 188,
+      "found_via": [
+        "medical spa",
+        "laser clinic",
+        "skin care clinic"
+      ],
+      "short_name": "Skin Desire"
+    },
+    {
+      "place_id": "ChIJRzCReoRDK4gRZKxrEB7olh8",
+      "name": "Enhanced Aesthetics Medi Spa",
+      "vicinity": "3449 Covent Crescent, Mississauga",
+      "rating": 4.9,
+      "user_ratings_total": 61,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic"
+      ],
+      "short_name": "Enhanced"
+    },
+    {
+      "place_id": "ChIJD6gO0JNdK4gRkxIHZZV_6to",
+      "name": "Lucent Medical Aesthetics",
+      "vicinity": "3008 Preserve Dr, Oakville",
+      "rating": 4.8,
+      "user_ratings_total": 40,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic",
+        "laser clinic"
+      ],
+      "short_name": "Lucent"
+    },
+    {
+      "place_id": "ChIJneG_FvVcK4gRZMi-V-PWtpw",
+      "name": "Venus Medical Spa - Oakville",
+      "vicinity": "147 Lakeshore Rd W, Oakville",
+      "rating": 5,
+      "user_ratings_total": 92,
+      "found_via": [
+        "medical spa",
+        "skin care clinic"
+      ],
+      "short_name": "Venus"
+    },
+    {
+      "place_id": "ChIJQ5VTnitdK4gRS6MsgyqZ-cc",
+      "name": "S.D. Medical Spa",
+      "vicinity": "117 Cross Ave B6, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 131,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "S.D."
+    },
+    {
+      "place_id": "ChIJBQlzE9FdK4gRXEE3ymrt6uw",
+      "name": "North Medical Spa",
+      "vicinity": "239 Lakeshore Rd E, Oakville",
+      "rating": 4.8,
+      "user_ratings_total": 76,
+      "found_via": [
+        "medical spa"
+      ],
+      "short_name": "North Medical"
+    },
+    {
+      "place_id": "ChIJKfsMaJ1dK4gRqEkugkPaikU",
+      "name": "DermaZone Medical Spa",
+      "vicinity": "481 Morden Rd #3, Oakville",
+      "rating": 5,
+      "user_ratings_total": 139,
+      "found_via": [
+        "medical spa",
+        "laser clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "DermaZone"
+    },
+    {
+      "place_id": "ChIJbVcJx0VEK4gRbK8IdNE1q70",
+      "name": "MedSpa Mississauga: New You Centre",
+      "vicinity": "1651 Lakeshore Rd W, Mississauga",
+      "rating": 4.5,
+      "user_ratings_total": 488,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic",
+        "cosmetic clinic",
+        "laser clinic",
+        "beauty clinic"
+      ],
+      "short_name": "MedSpa"
+    },
+    {
+      "place_id": "ChIJfVtH2p5nK4gRqi0IMOkfAdI",
+      "name": "Sun & Shade Med Spa - Laser & Skin Clinic Oakville",
+      "vicinity": "2501 Third Line #16, Oakville",
+      "rating": 4.8,
+      "user_ratings_total": 168,
+      "found_via": [
+        "medical spa",
+        "laser clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Sun"
+    },
+    {
+      "place_id": "ChIJcbvZWzNdK4gRV3xoKFJAiJg",
+      "name": "Amore Skin And Wellness Center",
+      "vicinity": "83 Reynolds St, Oakville",
+      "rating": 4.7,
+      "user_ratings_total": 194,
+      "found_via": [
+        "medical spa",
+        "cosmetic clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Amore"
+    },
+    {
+      "place_id": "ChIJ_037NYZdK4gRJx9lMZin38c",
+      "name": "The Crow's Foot Medical Spa",
+      "vicinity": "2417 Marine Dr, Oakville",
+      "rating": 5,
+      "user_ratings_total": 20,
+      "found_via": [
+        "medical spa"
+      ],
+      "short_name": "Crow's"
+    },
+    {
+      "place_id": "ChIJw-L3fG1EK4gRjnWBm7H5C2Y",
+      "name": "ID Luxury Med Spa - Laser Hair Removal Service, Facial, Spa, and Botox and Fillers services",
+      "vicinity": "1575 Clarkson Rd N Unit-6, Mississauga",
+      "rating": 4.9,
+      "user_ratings_total": 89,
+      "found_via": [
+        "medical spa"
+      ],
+      "short_name": "ID"
+    },
+    {
+      "place_id": "ChIJjzyUjApdK4gREuFph0z4Txw",
+      "name": "Meraki Medi Spa - Medical Spa in Oakville",
+      "vicinity": "410 North Service Rd E Suite 300, Oakville",
+      "rating": 5,
+      "user_ratings_total": 214,
+      "found_via": [
+        "medical spa",
+        "laser clinic"
+      ],
+      "short_name": "Meraki"
+    },
+    {
+      "place_id": "ChIJPeYWq4ZDK4gR6YwlOhKZRwM",
+      "name": "Luna’s Medical Aesthetics",
+      "vicinity": "2904 S Sheridan Way, Oakville",
+      "rating": 5,
+      "user_ratings_total": 23,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic"
+      ],
+      "short_name": "Luna's Medical"
+    },
+    {
+      "place_id": "ChIJl6RumoNlK4gRIOUkUQ7iXNg",
+      "name": "Glass Skin Med Spa",
+      "vicinity": "256 Church St #7, Oakville",
+      "rating": 5,
+      "user_ratings_total": 49,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic"
+      ],
+      "short_name": "Glass"
+    },
+    {
+      "place_id": "ChIJV53QKP5DK4gRs2GQkurXy88",
+      "name": "Elite Medical Spa",
+      "vicinity": "1525 Cornwall Rd #24, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 38,
+      "found_via": [
+        "medical spa",
+        "laser clinic"
+      ],
+      "short_name": "Elite"
+    },
+    {
+      "place_id": "ChIJs6p4xrNdK4gRw5mRpTCEOuk",
+      "name": "Lara's Beauty - Med Center",
+      "vicinity": "323 Church St, Oakville",
+      "rating": 4.8,
+      "user_ratings_total": 43,
+      "found_via": [
+        "medical spa",
+        "laser clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Lara's"
+    },
+    {
+      "place_id": "ChIJW3Duj-JDK4gR5cbloLf43_w",
+      "name": "Solange Medical Aesthetics Mississauga",
+      "vicinity": "2170 Dunwin Dr Unit 2, Mississauga",
+      "rating": 4.2,
+      "user_ratings_total": 71,
+      "found_via": [
+        "medical spa"
+      ],
+      "short_name": "Solange"
+    },
+    {
+      "place_id": "ChIJv2y5TGBdK4gRYhhjBNnAnws",
+      "name": "Revival Med Spa",
+      "vicinity": "122 Lakeshore Rd W, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 147,
+      "found_via": [
+        "medical spa"
+      ],
+      "short_name": "Revival"
+    },
+    {
+      "place_id": "ChIJ__8_PcdcK4gRCDPyuIkBJL4",
+      "name": "Sonya's Med Spa",
+      "vicinity": "1495 Cornwall Rd #33, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 50,
+      "found_via": [
+        "medical spa"
+      ],
+      "short_name": "Sonya's"
+    },
+    {
+      "place_id": "ChIJh5nbOcdcK4gRPc46WDosphI",
+      "name": "Skin Vitality Medical Clinic Oakville",
+      "vicinity": "481 Cornwall Rd, Oakville",
+      "rating": 4.6,
+      "user_ratings_total": 957,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic",
+        "cosmetic clinic",
+        "laser clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Skin Vitality"
+    },
+    {
+      "place_id": "ChIJYebM9ptFK4gRzkWfyyyuP0k",
+      "name": "Amiyah Laser Spa",
+      "vicinity": "back of, the building, Unit 207, 1107 Lorne Park Rd Second Floor, Mississauga",
+      "rating": 4.9,
+      "user_ratings_total": 90,
+      "found_via": [
+        "medical spa",
+        "laser clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Amiyah"
+    },
+    {
+      "place_id": "ChIJ29vVenkvK4gRlwU_OiOmAqo",
+      "name": "Vistoso Med Spa",
+      "vicinity": "474 Morden Rd, Oakville",
+      "rating": 4.2,
+      "user_ratings_total": 123,
+      "found_via": [
+        "medical spa"
+      ],
+      "short_name": "Vistoso"
+    },
+    {
+      "place_id": "ChIJ2wF2oVNdK4gRondK-MJbbNM",
+      "name": "Skin Soul Medspa",
+      "vicinity": "Inside Clinic & Co, 238 Lakeshore Rd E, Oakville",
+      "rating": 5,
+      "user_ratings_total": 53,
+      "found_via": [
+        "medical spa",
+        "laser clinic",
+        "skin care clinic"
+      ],
+      "short_name": "Skin Soul"
+    },
+    {
+      "place_id": "ChIJU9Ig5btDK4gRofyW6xt8AoE",
+      "name": "GoldTana Med Spa - Oakville’s Premier Med Spa",
+      "vicinity": "2904 S Sheridan Way, Oakville",
+      "rating": 4.7,
+      "user_ratings_total": 12,
+      "found_via": [
+        "medical spa",
+        "laser clinic"
+      ],
+      "short_name": "GoldTana"
+    },
+    {
+      "place_id": "ChIJSXt11jI_K4gRAMn83P9wBRE",
+      "name": "RD Harmony Med Spa | Chemical Peel in Oakville, Ontario | Microdermabrasion in Oakville, Ontario",
+      "vicinity": "78 Jones St, Oakville",
+      "rating": 5,
+      "user_ratings_total": 18,
+      "found_via": [
+        "medical spa",
+        "skin care clinic"
+      ],
+      "short_name": "RD Harmony"
+    },
+    {
+      "place_id": "ChIJ6Q0XEYFdK4gRRdrZU7rX_kU",
+      "name": "Assia Beauty Clinic",
+      "vicinity": "315 Lakeshore Rd E Unit 200, Oakville",
+      "rating": 5,
+      "user_ratings_total": 75,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Assia"
+    },
+    {
+      "place_id": "ChIJD3pul2phK4gRsHQjWgapG9U",
+      "name": "Blissful Beauty Spa",
+      "vicinity": "1107 Lorne Park Rd #4, Mississauga",
+      "rating": 4.5,
+      "user_ratings_total": 16,
+      "found_via": [
+        "medical spa"
+      ],
+      "short_name": "Blissful"
+    },
+    {
+      "place_id": "ChIJN1jGs3hfK4gRAcibg2u99dI",
+      "name": "Distinct Medical Aesthetics",
+      "vicinity": "11 Bronte Rd Unit 29, Oakville",
+      "rating": 5,
+      "user_ratings_total": 210,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic",
+        "cosmetic clinic",
+        "laser clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Distinct"
+    },
+    {
+      "place_id": "ChIJq8QWRY9FK4gRJ_ya9bv0gPw",
+      "name": "CADMEN Clinic - Hair Loss + Face Centre",
+      "vicinity": "1684 Lakeshore Rd W #18, Mississauga",
+      "rating": 5,
+      "user_ratings_total": 30,
+      "found_via": [
+        "medical spa",
+        "cosmetic clinic",
+        "beauty clinic"
+      ],
+      "short_name": "CADMEN"
+    },
+    {
+      "place_id": "ChIJvcxeye9DK4gR7hBWnBP5wro",
+      "name": "Village Wellness Spa",
+      "vicinity": "1900 Dundas St W Suite 27, Mississauga",
+      "rating": 4.7,
+      "user_ratings_total": 329,
+      "found_via": [
+        "medical spa"
+      ],
+      "short_name": "Village"
+    },
+    {
+      "place_id": "ChIJJRiajgs1K4gRGGhiJowKnAM",
+      "name": "The Glam House Clinic",
+      "vicinity": "130 Thomas St, Oakville",
+      "rating": 5,
+      "user_ratings_total": 34,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic",
+        "cosmetic clinic",
+        "laser clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Glam House"
+    },
+    {
+      "place_id": "ChIJ99gSWRhdK4gRLs3VlqiSy8U",
+      "name": "Dolce Vita Medical Spa",
+      "vicinity": "3151 Buttonbush Trl, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 107,
+      "found_via": [
+        "medical spa"
+      ],
+      "short_name": "Dolce"
+    },
+    {
+      "place_id": "ChIJ2dzIdF9DK4gRsrBQtP43d0I",
+      "name": "Rejuvenation Dermatology Clinic Oakville",
+      "vicinity": "2295 Bristol Cir Unit 101, Oakville",
+      "rating": 4.7,
+      "user_ratings_total": 1460,
+      "found_via": [
+        "medical spa",
+        "cosmetic clinic",
+        "skin care clinic"
+      ],
+      "short_name": "Rejuvenation"
+    },
+    {
+      "place_id": "ChIJVYQQ9MBdK4gRGu6llq7sbZQ",
+      "name": "LyfeMedica Wellness",
+      "vicinity": "710 Dorval Dr Suite 200, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 72,
+      "found_via": [
+        "medical spa"
+      ],
+      "short_name": "LyfeMedica"
+    },
+    {
+      "place_id": "ChIJSy6_yTtdK4gRZDXHdZtc844",
+      "name": "Injex Oakville",
+      "vicinity": "154 Kerr St, Oakville",
+      "rating": 5,
+      "user_ratings_total": 58,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic",
+        "cosmetic clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Injex"
+    },
+    {
+      "place_id": "ChIJaSK0znFeK4gRzb4BeBfPoLs",
+      "name": "Secret Faces",
+      "vicinity": "108 Burnhamthorpe Rd E, Oakville",
+      "rating": 5,
+      "user_ratings_total": 154,
+      "found_via": [
+        "medical spa"
+      ],
+      "short_name": "Secret"
+    },
+    {
+      "place_id": "ChIJSULg5pFcK4gRPyYKScnp4gw",
+      "name": "Beautesache",
+      "vicinity": "288 Lakeshore Rd E #7, Oakville",
+      "rating": 4.7,
+      "user_ratings_total": 12,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic",
+        "laser clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Beautesache"
+    },
+    {
+      "place_id": "ChIJA8mhZ_pcK4gR8uRCbhP1gXM",
+      "name": "Oakville Medical Aesthetics",
+      "vicinity": "2345 Wyecroft Rd Unit 5, Oakville",
+      "rating": 5,
+      "user_ratings_total": 38,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic"
+      ],
+      "short_name": "Oakville Medical Aesthetics"
+    },
+    {
+      "place_id": "ChIJbUwCr39DK4gRDxdcz-cRecg",
+      "name": "Aafiyat Advanced Aesthetics - Skin Care & Laser Treatment Clinic in Mississauga",
+      "vicinity": "3465 Platinum Dr Unit 80, Mississauga",
+      "rating": 4.8,
+      "user_ratings_total": 183,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic",
+        "cosmetic clinic",
+        "laser clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Aafiyat"
+    },
+    {
+      "place_id": "ChIJgUgdRzNDK4gRxplkUZ4bgd8",
+      "name": "Canada Medlaser Oakville",
+      "vicinity": "2333 Taunton Rd Unit 3, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 510,
+      "found_via": [
+        "medical spa",
+        "laser clinic"
+      ],
+      "short_name": "Canada"
+    },
+    {
+      "place_id": "ChIJ68MKfL1DK4gRVb-PeLpjLnU",
+      "name": "Face Sculptor Medical Aesthetic Clinic",
+      "vicinity": "Skyward Business Centre, 2255 Dundas St W #308, Mississauga",
+      "rating": 5,
+      "user_ratings_total": 150,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic",
+        "cosmetic clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Face"
+    },
+    {
+      "place_id": "ChIJRRonNopEK4gRfSQPInB_Pb4",
+      "name": "La Unique Laser Centre",
+      "vicinity": "950 Southdown Rd b6, Mississauga",
+      "rating": 4.8,
+      "user_ratings_total": 476,
+      "found_via": [
+        "medical spa",
+        "laser clinic",
+        "beauty clinic"
+      ],
+      "short_name": "La"
+    },
+    {
+      "place_id": "ChIJ1wqLC_VdK4gRJ5nNQccGYiM",
+      "name": "Ruya Aurèlle Medical Aesthetics",
+      "vicinity": "146 Lakeshore Rd W A2, Oakville",
+      "rating": 5,
+      "user_ratings_total": 3,
+      "found_via": [
+        "medical spa"
+      ],
+      "short_name": "Ruya"
+    },
+    {
+      "place_id": "ChIJL3H8cJFcK4gR6CI_NRDqT5c",
+      "name": "GraceMed Kerr Village Oakville",
+      "vicinity": "135 Brant St, Oakville",
+      "rating": 5,
+      "user_ratings_total": 106,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic",
+        "cosmetic clinic",
+        "laser clinic",
+        "skin care clinic"
+      ],
+      "short_name": "GraceMed Kerr"
+    },
+    {
+      "place_id": "ChIJH4gKOLpdK4gRSAOpZyNEf4s",
+      "name": "Skin Beauty and Beyond",
+      "vicinity": "165 Cross Ave #102, Oakville",
+      "rating": 5,
+      "user_ratings_total": 308,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic",
+        "cosmetic clinic",
+        "laser clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Beauty and Beyond"
+    },
+    {
+      "place_id": "ChIJc0IMdvVcK4gRVHBb5aUV0Fk",
+      "name": "New Age Laser Clinic",
+      "vicinity": "123 Lakeshore Rd W, Oakville",
+      "rating": 4.8,
+      "user_ratings_total": 48,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic",
+        "cosmetic clinic",
+        "laser clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "New Age Laser"
+    },
+    {
+      "place_id": "ChIJlxlmTg5hK4gReYP4UbtR1Lg",
+      "name": "Tufford Medical Aesthetics",
+      "vicinity": "60 Rebecca St, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 108,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic"
+      ],
+      "short_name": "Tufford"
+    },
+    {
+      "place_id": "ChIJ46ycLBWXLIgRsRyHeKQHPEk",
+      "name": "BeautiFly Medi Spa",
+      "vicinity": "2300 Lakeshore Rd W, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 56,
+      "found_via": [
+        "medical spa"
+      ],
+      "short_name": "BeautiFly"
+    },
+    {
+      "place_id": "ChIJK8kPOTldK4gRQhjejRksZYQ",
+      "name": "Impact Medical Cosmetics - Affordable MedSpa Oakville",
+      "vicinity": "128 Trafalgar Rd, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 194,
+      "found_via": [
+        "medical spa",
+        "aesthetic clinic",
+        "cosmetic clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Impact"
+    },
+    {
+      "place_id": "ChIJNeT4LVxEK4gRrTxNkJYxGEI",
+      "name": "Revive Skin Clinic & Boutique",
+      "vicinity": "1834 Lakeshore Rd W, Mississauga",
+      "rating": 4.9,
+      "user_ratings_total": 40,
+      "found_via": [
+        "medical spa",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Revive"
+    },
+    {
+      "place_id": "ChIJpU445ch54YsRNta2wKa9goA",
+      "name": "Skin9Studio - Oakville",
+      "vicinity": "2828 Kingsway Dr Unit # 3, Oakville",
+      "rating": 5,
+      "user_ratings_total": 56,
+      "found_via": [
+        "medical spa",
+        "skin care clinic"
+      ],
+      "short_name": "Skin9Studio"
+    },
+    {
+      "place_id": "ChIJLT6WWRVdK4gRxbexfSg0Vu4",
+      "name": "Nova Aesthetic Oakville | Skin Care Clinic",
+      "vicinity": "301 Robinson St unit 3, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 127,
+      "found_via": [
+        "aesthetic clinic",
+        "cosmetic clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Nova Aesthetic"
+    },
+    {
+      "place_id": "ChIJJYU1n35BK4gRy2d3mvzAsJQ",
+      "name": "Lure Aesthetic Clinic",
+      "vicinity": "216 Oak Park Blvd Unit 110, Oakville",
+      "rating": 5,
+      "user_ratings_total": 2,
+      "found_via": [
+        "aesthetic clinic",
+        "cosmetic clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Lure"
+    },
+    {
+      "place_id": "ChIJi7rXLOZdK4gRoTNAAItlUKI",
+      "name": "DrD Aesthetics",
+      "vicinity": "1060 Speers Rd #105, Oakville",
+      "rating": 4.8,
+      "user_ratings_total": 19,
+      "found_via": [
+        "aesthetic clinic",
+        "cosmetic clinic",
+        "skin care clinic"
+      ],
+      "short_name": "DrD"
+    },
+    {
+      "place_id": "ChIJwbTvwPZcK4gRj41aSBFN2Gc",
+      "name": "APT Medical Aesthetics",
+      "vicinity": "1276A Cornwall Rd, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 146,
+      "found_via": [
+        "aesthetic clinic",
+        "cosmetic clinic",
+        "skin care clinic"
+      ],
+      "short_name": "APT"
+    },
+    {
+      "place_id": "ChIJ7Ra6fdZDK4gRoaxKCoc4gp8",
+      "name": "TWINESSE skin & laser clinic",
+      "vicinity": "1911 Ironoak Wy unit #6, Oakville",
+      "rating": 5,
+      "user_ratings_total": 68,
+      "found_via": [
+        "aesthetic clinic",
+        "cosmetic clinic",
+        "laser clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "TWINESSE"
+    },
+    {
+      "place_id": "ChIJbT6qTtZDK4gRMuorPtyoQLQ",
+      "name": "The wrinkle wrangler",
+      "vicinity": "1464 Cornwall Rd #2, Oakville",
+      "rating": 5,
+      "user_ratings_total": 52,
+      "found_via": [
+        "aesthetic clinic",
+        "laser clinic",
+        "beauty clinic"
+      ],
+      "short_name": "wrinkle wrangler"
+    },
+    {
+      "place_id": "ChIJG_rATdpDK4gRHLx57d0P3_I",
+      "name": "SAM’s Aesthetics Mississauga",
+      "vicinity": "2979 Unity Gate #3, Mississauga",
+      "rating": 4.8,
+      "user_ratings_total": 241,
+      "found_via": [
+        "aesthetic clinic",
+        "laser clinic",
+        "beauty clinic"
+      ],
+      "short_name": "SAM’s"
+    },
+    {
+      "place_id": "ChIJmYleuEJBK4gRbinTLKcOGrc",
+      "name": "BeautiDoor Cosmetic Clinic",
+      "vicinity": "3545 Odyssey Dr #20, Mississauga",
+      "rating": 4.8,
+      "user_ratings_total": 69,
+      "found_via": [
+        "aesthetic clinic",
+        "cosmetic clinic",
+        "laser clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "BeautiDoor"
+    },
+    {
+      "place_id": "ChIJQerYqwnAy0wRZPu8FUgpzCs",
+      "name": "Skin Gleam Aesthetics",
+      "vicinity": "3075 Hospital Gate unit 219, Oakville",
+      "rating": 5,
+      "user_ratings_total": 2,
+      "found_via": [
+        "aesthetic clinic"
+      ],
+      "short_name": "Skin Gleam"
+    },
+    {
+      "place_id": "ChIJGXA8o-pdK4gRYoZIJ0pgYw0",
+      "name": "Chazah Cosmetic Clinic",
+      "vicinity": "710 Dorval Dr Suite 205, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 59,
+      "found_via": [
+        "aesthetic clinic",
+        "cosmetic clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Chazah"
+    },
+    {
+      "place_id": "ChIJZ22T1hBCK4gRmTV75gSYLq4",
+      "name": "Beauty Bar By Akhlas",
+      "vicinity": "2155 Leanne Blvd # 120, Mississauga",
+      "rating": 5,
+      "user_ratings_total": 170,
+      "found_via": [
+        "aesthetic clinic",
+        "laser clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Beauty Bar"
+    },
+    {
+      "place_id": "ChIJRX7nzPZGK4gRCwyxoedBIXg",
+      "name": "Laserbody MD",
+      "vicinity": "802 Southdown Rd Unit C3, Mississauga",
+      "rating": 4.7,
+      "user_ratings_total": 528,
+      "found_via": [
+        "aesthetic clinic",
+        "laser clinic"
+      ],
+      "short_name": "Laserbody"
+    },
+    {
+      "place_id": "ChIJkVjnn1xEK4gRWhgb5FKiRzk",
+      "name": "Spa In The Village Aesthetics & Laser Clinic",
+      "vicinity": "1712 Lakeshore Road West Upper Level, Mississauga",
+      "rating": 4.9,
+      "user_ratings_total": 38,
+      "found_via": [
+        "aesthetic clinic",
+        "laser clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Spa In"
+    },
+    {
+      "place_id": "ChIJqfKkveVdK4gRpyMej78Xmyg",
+      "name": "Boutique Medical Aesthetics",
+      "vicinity": "70 Shepherd Rd, Oakville",
+      "rating": 4.7,
+      "user_ratings_total": 72,
+      "found_via": [
+        "aesthetic clinic"
+      ],
+      "short_name": "Boutique Medical"
+    },
+    {
+      "place_id": "ChIJv8hYSLpDK4gRMMlF9yH63ZU",
+      "name": "Bare Skin Aesthetics",
+      "vicinity": "2575 Dundas St W Unit 24, Mississauga",
+      "rating": 5,
+      "user_ratings_total": 14,
+      "found_via": [
+        "aesthetic clinic"
+      ],
+      "short_name": "Bare"
+    },
+    {
+      "place_id": "ChIJ6R-PpylDK4gR7tsMY8ki-ik",
+      "name": "Lip Doctor - Skin and Cosmetic Clinic",
+      "vicinity": "2390 Bristol Cir #1, Oakville",
+      "rating": 4.8,
+      "user_ratings_total": 35,
+      "found_via": [
+        "cosmetic clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Lip Doctor"
+    },
+    {
+      "place_id": "ChIJVXXT28RcK4gRZVj9jC7Fd6E",
+      "name": "GraceMed Midtown (Briarwood) Oakville",
+      "vicinity": "406 North Service Rd E #1, Oakville",
+      "rating": 4.6,
+      "user_ratings_total": 55,
+      "found_via": [
+        "cosmetic clinic"
+      ],
+      "short_name": "GraceMed Midtown"
+    },
+    {
+      "place_id": "ChIJv7i1e2JDK4gRmuy_Z2wLlP0",
+      "name": "Verso Surgery Centre | Toronto's Top Rated Plastic Surgery Centre",
+      "vicinity": "1148 Winston Churchill Blvd b4, Oakville",
+      "rating": 4.7,
+      "user_ratings_total": 136,
+      "found_via": [
+        "cosmetic clinic"
+      ],
+      "short_name": "Verso Surgery"
+    },
+    {
+      "place_id": "ChIJjXif5LJcK4gRSpPIncd2Gzs",
+      "name": "ICLS Plastic Surgery",
+      "vicinity": "1344 Cornwall Rd, Oakville",
+      "rating": 4.8,
+      "user_ratings_total": 1061,
+      "found_via": [
+        "cosmetic clinic",
+        "laser clinic"
+      ],
+      "short_name": "ICLS Plastic"
+    },
+    {
+      "place_id": "ChIJcxCf8DpDK4gRHU_7lMHwW0g",
+      "name": "Lotus beauty centre",
+      "vicinity": "2575 Dundas St W, Mississauga",
+      "rating": 5,
+      "user_ratings_total": 34,
+      "found_via": [
+        "cosmetic clinic",
+        "laser clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Lotus"
+    },
+    {
+      "place_id": "ChIJmzpiSEZDK4gR_GrXz9vJrjg",
+      "name": "Beauty Swan Paradise",
+      "vicinity": "Bronte Rd, Oakville",
+      "rating": 5,
+      "user_ratings_total": 16,
+      "found_via": [
+        "cosmetic clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Beauty Swan"
+    },
+    {
+      "place_id": "ChIJec4PfzA5K4gRhP2eajSl4WU",
+      "name": "K-Beauty Factory | Skin Care Clinic",
+      "vicinity": "3100 Ridgeway Dr #17, Mississauga",
+      "rating": 4.5,
+      "user_ratings_total": 64,
+      "found_via": [
+        "cosmetic clinic",
+        "laser clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "K"
+    },
+    {
+      "place_id": "ChIJvfHT0xRnK4gRMhp-Rf9aPaY",
+      "name": "Oakville Flawless Cosmetic Medical Spa | Botox•Filler•Laser•Sofwave",
+      "vicinity": "3066 George Savage Ave, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 129,
+      "found_via": [
+        "cosmetic clinic"
+      ],
+      "short_name": "Oakville Flawless"
+    },
+    {
+      "place_id": "ChIJV5JjDVNDK4gR_Jj2vLNcRGY",
+      "name": "The Paris Laser Clinic",
+      "vicinity": "3535 Odyssey Dr Unit 91, Mississauga",
+      "rating": 5,
+      "user_ratings_total": 202,
+      "found_via": [
+        "cosmetic clinic",
+        "laser clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Paris"
+    },
+    {
+      "place_id": "ChIJRZkOkkVrK4gRD8fDaDXK8Kw",
+      "name": "Swan Beauty Clinic",
+      "vicinity": "1158 Winston Churchill Blvd, Oakville",
+      "rating": 5,
+      "user_ratings_total": 9,
+      "found_via": [
+        "cosmetic clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Swan"
+    },
+    {
+      "place_id": "ChIJ4-hXMjdEK4gREehA7tnu-IQ",
+      "name": "Blossom Skin Boutique",
+      "vicinity": "1400 Lakeshore Rd W #3, Mississauga",
+      "rating": 5,
+      "user_ratings_total": 51,
+      "found_via": [
+        "cosmetic clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Blossom"
+    },
+    {
+      "place_id": "ChIJ-2ugBiNFK4gRtfDx0BpmdSo",
+      "name": "Canada Medlaser Mississauga",
+      "vicinity": "1705 Lakeshore Rd W, Mississauga",
+      "rating": 4.8,
+      "user_ratings_total": 268,
+      "found_via": [
+        "laser clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Canada"
+    },
+    {
+      "place_id": "ChIJN2og_zdnK4gRSuPFCF62fgU",
+      "name": "Distill Laser Clinic Oakville",
+      "vicinity": "3075 Hospital Gate Suite 422, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 134,
+      "found_via": [
+        "laser clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Distill"
+    },
+    {
+      "place_id": "ChIJS1Jyzm1vK4gR6qjdfpTzkko",
+      "name": "Celine Laser Clinic",
+      "vicinity": "360 Dundas St E Unit B1, Oakville",
+      "rating": 5,
+      "user_ratings_total": 14,
+      "found_via": [
+        "laser clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Celine"
+    },
+    {
+      "place_id": "ChIJQxHsBpZDK4gRPcs9Gk32pLI",
+      "name": "Laserbody MD",
+      "vicinity": "2501 Prince Michael Drive C1, Oakville",
+      "rating": 4.7,
+      "user_ratings_total": 265,
+      "found_via": [
+        "laser clinic"
+      ],
+      "short_name": "Laserbody"
+    },
+    {
+      "place_id": "ChIJAZdgHUBDK4gRJaKJiCA2WLE",
+      "name": "My Laser Lady",
+      "vicinity": "3465 Platinum Dr Unit 92, Mississauga",
+      "rating": 4.3,
+      "user_ratings_total": 59,
+      "found_via": [
+        "laser clinic"
+      ],
+      "short_name": "My"
+    },
+    {
+      "place_id": "ChIJb_2KW9xcK4gR8Clt02EdOEw",
+      "name": "Beauty First Spa - Oakville Place",
+      "vicinity": "240 Leighland Ave floor 2 unit 139A, Oakville",
+      "rating": 4.8,
+      "user_ratings_total": 1229,
+      "found_via": [
+        "laser clinic"
+      ],
+      "short_name": "Beauty First"
+    },
+    {
+      "place_id": "ChIJAYKi409DK4gRscu5aIWxREI",
+      "name": "Marielles beauty clinic",
+      "vicinity": "2458 Dundas St W #13a, Mississauga",
+      "rating": 4.7,
+      "user_ratings_total": 12,
+      "found_via": [
+        "laser clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Marielles"
+    },
+    {
+      "place_id": "ChIJ5Y9N0cdCK4gRZdw0JXlSsps",
+      "name": "Allure Laser & Skin Studio",
+      "vicinity": "3060 Preserve Dr, Oakville",
+      "rating": 4.5,
+      "user_ratings_total": 158,
+      "found_via": [
+        "laser clinic",
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Allure"
+    },
+    {
+      "place_id": "ChIJI2nF1iJBK4gRvSUQiR2cZy8",
+      "name": "BeautyLAB by J",
+      "vicinity": "3075 Hospital Gate #306, Oakville",
+      "rating": 5,
+      "user_ratings_total": 26,
+      "found_via": [
+        "laser clinic",
+        "beauty clinic"
+      ],
+      "short_name": "BeautyLAB"
+    },
+    {
+      "place_id": "ChIJ3cxdEMtDK4gRm-fXkfc_1V8",
+      "name": "Men Zone Barbershop",
+      "vicinity": "209 Oak Park Blvd Unit 102, Oakville",
+      "rating": 4.8,
+      "user_ratings_total": 2294,
+      "found_via": [
+        "laser clinic"
+      ],
+      "short_name": "Men"
+    },
+    {
+      "place_id": "ChIJ-eU1ktlcK4gRq8kFyPWmxx8",
+      "name": "Jade Clinics",
+      "vicinity": "1235 Trafalgar Rd Unit#205B, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 100,
+      "found_via": [
+        "laser clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Jade"
+    },
+    {
+      "place_id": "ChIJfekWmu9dK4gRzRnnaax49H0",
+      "name": "Central Oakville Skin Revitalization",
+      "vicinity": "690 Dorval Dr unit 135, Oakville",
+      "rating": 5,
+      "user_ratings_total": 23,
+      "found_via": [
+        "laser clinic",
+        "skin care clinic"
+      ],
+      "short_name": "Central"
+    },
+    {
+      "place_id": "ChIJ0UZRQ-9DK4gRPu1YvDwg-N4",
+      "name": "Splendour Beauty Salon & Med Spa",
+      "vicinity": "Ridgeway Plaza, 3450 Platinum Dr unit 7, Mississauga",
+      "rating": 4.8,
+      "user_ratings_total": 98,
+      "found_via": [
+        "laser clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Splendour"
+    },
+    {
+      "place_id": "ChIJYWWf8dJDK4gRr_I0LojZxp4",
+      "name": "BLISSFULL BEAUTY CLINIC",
+      "vicinity": "216 Oak Park Blvd UNIT NO. 110, Oakville",
+      "rating": 5,
+      "user_ratings_total": 2,
+      "found_via": [
+        "laser clinic",
+        "beauty clinic"
+      ],
+      "short_name": "BLISSFULL"
+    },
+    {
+      "place_id": "ChIJ84xAjHxhK4gRbH9yX2grVD8",
+      "name": "Areej’s Laser and Skin Care",
+      "vicinity": "5963 Blue Spruce Ave, Burlington",
+      "rating": 5,
+      "user_ratings_total": 35,
+      "found_via": [
+        "laser clinic",
+        "skin care clinic"
+      ],
+      "short_name": "Areej’s"
+    },
+    {
+      "place_id": "ChIJy1oHWqxnK4gR-zM4XlL-LsI",
+      "name": "Ella laser care",
+      "vicinity": "1320 Shevchenko Blvd, Oakville",
+      "rating": 5,
+      "user_ratings_total": 8,
+      "found_via": [
+        "laser clinic"
+      ],
+      "short_name": "Ella"
+    },
+    {
+      "place_id": "ChIJCYju1-RGK4gRp7_DzyKXeV4",
+      "name": "Dermapure Mississauga Erin Mills",
+      "vicinity": "2145 Dunwin Dr Unit 6, Mississauga",
+      "rating": 4.7,
+      "user_ratings_total": 213,
+      "found_via": [
+        "laser clinic",
+        "skin care clinic"
+      ],
+      "short_name": "Dermapure"
+    },
+    {
+      "place_id": "ChIJcUZw0sBcK4gRwIRv5kejqN0",
+      "name": "WAXON Laser + Waxbar - Oakville Cornwall Rd",
+      "vicinity": "487 Cornwall Rd Unit E6, Oakville",
+      "rating": 4.6,
+      "user_ratings_total": 190,
+      "found_via": [
+        "laser clinic"
+      ],
+      "short_name": "WAXON"
+    },
+    {
+      "place_id": "ChIJ1424pCsjK4gR6a7_BZvB85c",
+      "name": "Skin Artist Laser Clinic",
+      "vicinity": "Inside Cadmen, 1684 Lakeshore Rd W #18B, Mississauga",
+      "rating": 5,
+      "user_ratings_total": 1,
+      "found_via": [
+        "laser clinic",
+        "skin care clinic"
+      ],
+      "short_name": "Skin Artist"
+    },
+    {
+      "place_id": "ChIJV9fDDOlcK4gR5QYgvBd0Trc",
+      "name": "GraceMed Olde Oakville",
+      "vicinity": "445 Inglehart St N, Oakville",
+      "rating": 4.4,
+      "user_ratings_total": 224,
+      "found_via": [
+        "laser clinic",
+        "skin care clinic"
+      ],
+      "short_name": "GraceMed Olde"
+    },
+    {
+      "place_id": "ChIJd9CgQK5GK4gRzlNPHAbJ-v8",
+      "name": "Magnifique Skin Care",
+      "vicinity": "2155 Leanne Blvd #248, Mississauga",
+      "rating": 5,
+      "user_ratings_total": 14,
+      "found_via": [
+        "skin care clinic"
+      ],
+      "short_name": "Magnifique"
+    },
+    {
+      "place_id": "ChIJRynFksJhK4gRQvrSNKaeDHY",
+      "name": "Radiance Dermatology",
+      "vicinity": "2108 Deer Pl, Burlington",
+      "rating": 5,
+      "user_ratings_total": 1,
+      "found_via": [
+        "skin care clinic"
+      ],
+      "short_name": "Radiance"
+    },
+    {
+      "place_id": "ChIJMc940XhDK4gR3dEnX2hicEI",
+      "name": "POWARFUL SKIN",
+      "vicinity": "3095 Glen Erin Dr #4, Mississauga",
+      "rating": 5,
+      "user_ratings_total": 1,
+      "found_via": [
+        "skin care clinic"
+      ],
+      "short_name": "POWARFUL"
+    },
+    {
+      "place_id": "ChIJtVUD8rJcK4gR6k-pwW9EB-8",
+      "name": "Oakville Skin and Dermatology at ICLS",
+      "vicinity": "1344 Cornwall Rd, Oakville",
+      "rating": 4.8,
+      "user_ratings_total": 69,
+      "found_via": [
+        "skin care clinic"
+      ],
+      "short_name": "ICLS Dermatology"
+    },
+    {
+      "place_id": "ChIJk_Szpic1K4gRmcnGQl7SiAA",
+      "name": "Skin by Tamsyn | Skin Studio",
+      "vicinity": "256 Church St Unit 3, Oakville",
+      "rating": 5,
+      "user_ratings_total": 40,
+      "found_via": [
+        "skin care clinic"
+      ],
+      "short_name": "Skin by"
+    },
+    {
+      "place_id": "ChIJCfYFc4RdK4gR0D_HgMK99hU",
+      "name": "Si MediSpa",
+      "vicinity": "2417 Marine Dr, Oakville",
+      "rating": 5,
+      "user_ratings_total": 42,
+      "found_via": [
+        "skin care clinic"
+      ],
+      "short_name": "Si"
+    },
+    {
+      "place_id": "ChIJITSG5UZFK4gRaXNpOZf4jt0",
+      "name": "Aesthetics by YB",
+      "vicinity": "1840 Lakeshore Rd W, Mississauga",
+      "rating": 5,
+      "user_ratings_total": 6,
+      "found_via": [
+        "skin care clinic",
+        "beauty clinic"
+      ],
+      "short_name": "Aesthetics"
+    },
+    {
+      "place_id": "ChIJp0IYYupdK4gR661pLka44wo",
+      "name": "SURFACE Dermatology Clinic",
+      "vicinity": "1931 Ironoak Wy, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 901,
+      "found_via": [
+        "skin care clinic"
+      ],
+      "short_name": "SURFACE"
+    },
+    {
+      "place_id": "ChIJAYAgYK9dK4gR1VYjJ-QyTzI",
+      "name": "Cardiff Medical Skin Centre",
+      "vicinity": "530 Speers Rd Unit 41, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 87,
+      "found_via": [
+        "skin care clinic"
+      ],
+      "short_name": "Cardiff"
+    },
+    {
+      "place_id": "ChIJBaZZTgRDK4gROKL6aYvKaLE",
+      "name": "Refine by Medcan",
+      "vicinity": "2275 Upper Middle Rd E #501, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 24,
+      "found_via": [
+        "skin care clinic"
+      ],
+      "short_name": "Refine"
+    },
+    {
+      "place_id": "ChIJnXoToFgKM68RLxwGN-EyerM",
+      "name": "Rose skin care clinic",
+      "vicinity": "410 North Service Rd E, Oakville",
+      "rating": 0.0,
+      "user_ratings_total": 0,
+      "found_via": [
+        "skin care clinic"
+      ],
+      "short_name": "Rose"
+    },
+    {
+      "place_id": "ChIJBRMxB1ZdK4gRcT2vHpSUwQk",
+      "name": "Pharmacy Care Clinic by Shoppers Drug Mart",
+      "vicinity": "183 Lakeshore Rd W, Oakville",
+      "rating": 5,
+      "user_ratings_total": 7,
+      "found_via": [
+        "skin care clinic"
+      ],
+      "short_name": "Pharmacy"
+    },
+    {
+      "place_id": "ChIJQ91xLSxdK4gRi0TKt_PtNFY",
+      "name": "Oakville Dermatology & Aesthetics - Dr. Kent Taylor, Dr. Christina Huang, Dr. Lynn Calvert and Dr. Emily Ballantyne",
+      "vicinity": "700 Dorval Dr SUITE# 604 (6th floor, Oakville",
+      "rating": 4.3,
+      "user_ratings_total": 64,
+      "found_via": [
+        "skin care clinic"
+      ],
+      "short_name": "Oakville Dermatology"
+    },
+    {
+      "place_id": "ChIJsQxnmXlDK4gRbFwZsEm2G0o",
+      "name": "Blush Body Bar",
+      "vicinity": "3700 Eglinton Ave W unit 62, Mississauga",
+      "rating": 5,
+      "user_ratings_total": 1,
+      "found_via": [
+        "skin care clinic"
+      ],
+      "short_name": "Blush"
+    },
+    {
+      "place_id": "ChIJD4cSeh5nK4gRVs9pR4PcOe8",
+      "name": "Dermaesthetics",
+      "vicinity": "3075 Hospital Gate #220, Oakville",
+      "rating": 5,
+      "user_ratings_total": 5,
+      "found_via": [
+        "skin care clinic"
+      ],
+      "short_name": "Dermaesthetics"
+    },
+    {
+      "place_id": "ChIJs1c_uThdK4gRGIPY0HT99No",
+      "name": "Adore You Clinic",
+      "vicinity": "345 Lakeshore Rd E #214, Oakville",
+      "rating": 5,
+      "user_ratings_total": 6,
+      "found_via": [
+        "beauty clinic"
+      ],
+      "short_name": "Adore"
+    },
+    {
+      "place_id": "ChIJvwS_7MpCK4gR4rH4uSlrizg",
+      "name": "Beauty and the Spa",
+      "vicinity": "216 Oak Park Blvd Unit 110, Oakville",
+      "rating": 4.9,
+      "user_ratings_total": 131,
+      "found_via": [
+        "beauty clinic"
+      ],
+      "short_name": "Beauty and"
+    },
+    {
+      "place_id": "ChIJXV9oy3BnK4gRc6EUiQ_83TA",
+      "name": "Nada Beauty Center",
+      "vicinity": "2083 Glenhampton Rd, Oakville",
+      "rating": 5,
+      "user_ratings_total": 14,
+      "found_via": [
+        "beauty clinic"
+      ],
+      "short_name": "Nada"
+    },
+    {
+      "place_id": "ChIJDeaOINpdK4gR8alK6kbgRK0",
+      "name": "Smooth Radiance - Laser Hair Removal | PRP Facial | PRP Hair Treatment",
+      "vicinity": "151 Randall St Unit 102, Oakville",
+      "rating": 4.8,
+      "user_ratings_total": 24,
+      "found_via": [
+        "beauty clinic"
+      ],
+      "short_name": "Smooth Radiance"
+    },
+    {
+      "place_id": "ChIJ-auSqLtfK4gRzaNoyN6AxBw",
+      "name": "Pink Beauty Paradise by. Natasha",
+      "vicinity": "2300 Lakeshore Rd W, Oakville",
+      "rating": 5,
+      "user_ratings_total": 2,
+      "found_via": [
+        "beauty clinic"
+      ],
+      "short_name": "Pink"
+    },
+    {
+      "place_id": "ChIJi7-SLGNDK4gR2XiwFTOOLgQ",
+      "name": "Forever 21 Beauty Clinic Mississauga",
+      "vicinity": "2255 Dundas St W Unit 127, Mississauga",
+      "rating": 3.7,
+      "user_ratings_total": 9,
+      "found_via": [
+        "beauty clinic"
+      ],
+      "short_name": "Forever"
+    },
+    {
+      "place_id": "ChIJVzg7H8RdK4gRgIdZUsB-5zY",
+      "name": "Rose Clinic",
+      "vicinity": "410 North Service Rd E, Oakville",
+      "rating": 5,
+      "user_ratings_total": 5,
+      "found_via": [
+        "beauty clinic"
+      ],
+      "short_name": "Rose"
+    }
+  ],
+  "entity_names": [
+    "Fyxson Medical Aesthetics",
+    "Hebe Beauty Bar",
+    "The Aesthetic Haus",
+    "SOL Skin Esthetics Spa - Oakville",
+    "Retreat Skin & Body Clinic",
+    "the pür glow Medical Spa",
+    "TS Skin Clinic & Wellness",
+    "Lax Lab Med • Injectables - PRP - Botox - Dermal Filler",
+    "Skin Desire Studio & Spa",
+    "Enhanced Aesthetics Medi Spa",
+    "Lucent Medical Aesthetics",
+    "Venus Medical Spa - Oakville",
+    "S.D. Medical Spa",
+    "North Medical Spa",
+    "DermaZone Medical Spa",
+    "MedSpa Mississauga: New You Centre",
+    "Sun & Shade Med Spa - Laser & Skin Clinic Oakville",
+    "Amore Skin And Wellness Center",
+    "The Crow's Foot Medical Spa",
+    "ID Luxury Med Spa - Laser Hair Removal Service, Facial, Spa, and Botox and Fillers services",
+    "Meraki Medi Spa - Medical Spa in Oakville",
+    "Luna’s Medical Aesthetics",
+    "Glass Skin Med Spa",
+    "Elite Medical Spa",
+    "Lara's Beauty - Med Center",
+    "Solange Medical Aesthetics Mississauga",
+    "Revival Med Spa",
+    "Sonya's Med Spa",
+    "Skin Vitality Medical Clinic Oakville",
+    "Amiyah Laser Spa",
+    "Vistoso Med Spa",
+    "Skin Soul Medspa",
+    "GoldTana Med Spa - Oakville’s Premier Med Spa",
+    "RD Harmony Med Spa | Chemical Peel in Oakville, Ontario | Microdermabrasion in Oakville, Ontario",
+    "Assia Beauty Clinic",
+    "Blissful Beauty Spa",
+    "Distinct Medical Aesthetics",
+    "CADMEN Clinic - Hair Loss + Face Centre",
+    "Village Wellness Spa",
+    "The Glam House Clinic",
+    "Dolce Vita Medical Spa",
+    "Rejuvenation Dermatology Clinic Oakville",
+    "LyfeMedica Wellness",
+    "Injex Oakville",
+    "Secret Faces",
+    "Beautesache",
+    "Oakville Medical Aesthetics",
+    "Aafiyat Advanced Aesthetics - Skin Care & Laser Treatment Clinic in Mississauga",
+    "Canada Medlaser Oakville",
+    "Face Sculptor Medical Aesthetic Clinic",
+    "La Unique Laser Centre",
+    "Ruya Aurèlle Medical Aesthetics",
+    "GraceMed Kerr Village Oakville",
+    "Skin Beauty and Beyond",
+    "New Age Laser Clinic",
+    "Tufford Medical Aesthetics",
+    "BeautiFly Medi Spa",
+    "Impact Medical Cosmetics - Affordable MedSpa Oakville",
+    "Revive Skin Clinic & Boutique",
+    "Skin9Studio - Oakville",
+    "Nova Aesthetic Oakville | Skin Care Clinic",
+    "Lure Aesthetic Clinic",
+    "DrD Aesthetics",
+    "APT Medical Aesthetics",
+    "TWINESSE skin & laser clinic",
+    "The wrinkle wrangler",
+    "SAM’s Aesthetics Mississauga",
+    "BeautiDoor Cosmetic Clinic",
+    "Skin Gleam Aesthetics",
+    "Chazah Cosmetic Clinic",
+    "Beauty Bar By Akhlas",
+    "Laserbody MD",
+    "Spa In The Village Aesthetics & Laser Clinic",
+    "Boutique Medical Aesthetics",
+    "Bare Skin Aesthetics",
+    "Lip Doctor - Skin and Cosmetic Clinic",
+    "GraceMed Midtown (Briarwood) Oakville",
+    "Verso Surgery Centre | Toronto's Top Rated Plastic Surgery Centre",
+    "ICLS Plastic Surgery",
+    "Lotus beauty centre",
+    "Beauty Swan Paradise",
+    "K-Beauty Factory | Skin Care Clinic",
+    "Oakville Flawless Cosmetic Medical Spa | Botox•Filler•Laser•Sofwave",
+    "The Paris Laser Clinic",
+    "Swan Beauty Clinic",
+    "Blossom Skin Boutique",
+    "Canada Medlaser Mississauga",
+    "Distill Laser Clinic Oakville",
+    "Celine Laser Clinic",
+    "Laserbody MD",
+    "My Laser Lady",
+    "Beauty First Spa - Oakville Place",
+    "Marielles beauty clinic",
+    "Allure Laser & Skin Studio",
+    "BeautyLAB by J",
+    "Men Zone Barbershop",
+    "Jade Clinics",
+    "Central Oakville Skin Revitalization",
+    "Splendour Beauty Salon & Med Spa",
+    "BLISSFULL BEAUTY CLINIC",
+    "Areej’s Laser and Skin Care",
+    "Ella laser care",
+    "Dermapure Mississauga Erin Mills",
+    "WAXON Laser + Waxbar - Oakville Cornwall Rd",
+    "Skin Artist Laser Clinic",
+    "GraceMed Olde Oakville",
+    "Magnifique Skin Care",
+    "Radiance Dermatology",
+    "POWARFUL SKIN",
+    "Oakville Skin and Dermatology at ICLS",
+    "Skin by Tamsyn | Skin Studio",
+    "Si MediSpa",
+    "Aesthetics by YB",
+    "SURFACE Dermatology Clinic",
+    "Cardiff Medical Skin Centre",
+    "Refine by Medcan",
+    "Rose skin care clinic",
+    "Pharmacy Care Clinic by Shoppers Drug Mart",
+    "Oakville Dermatology & Aesthetics - Dr. Kent Taylor, Dr. Christina Huang, Dr. Lynn Calvert and Dr. Emily Ballantyne",
+    "Blush Body Bar",
+    "Dermaesthetics",
+    "Adore You Clinic",
+    "Beauty and the Spa",
+    "Nada Beauty Center",
+    "Smooth Radiance - Laser Hair Removal | PRP Facial | PRP Hair Treatment",
+    "Pink Beauty Paradise by. Natasha",
+    "Forever 21 Beauty Clinic Mississauga",
+    "Rose Clinic"
+  ],
+  "short_names": [
+    "Fyxson",
+    "Hebe",
+    "Aesthetic Haus",
+    "SOL",
+    "Retreat",
+    "pür",
+    "TS",
+    "Lax Lab",
+    "Skin Desire",
+    "Enhanced",
+    "Lucent",
+    "Venus",
+    "S.D.",
+    "North Medical",
+    "DermaZone",
+    "MedSpa",
+    "Sun",
+    "Amore",
+    "Crow's",
+    "ID",
+    "Meraki",
+    "Luna's Medical",
+    "Glass",
+    "Elite",
+    "Lara's",
+    "Solange",
+    "Revival",
+    "Sonya's",
+    "Skin Vitality",
+    "Amiyah",
+    "Vistoso",
+    "Skin Soul",
+    "GoldTana",
+    "RD Harmony",
+    "Assia",
+    "Blissful",
+    "Distinct",
+    "CADMEN",
+    "Village",
+    "Glam House",
+    "Dolce",
+    "Rejuvenation",
+    "LyfeMedica",
+    "Injex",
+    "Secret",
+    "Beautesache",
+    "Oakville Medical Aesthetics",
+    "Aafiyat",
+    "Canada",
+    "Face",
+    "La",
+    "Ruya",
+    "GraceMed Kerr",
+    "Beauty and Beyond",
+    "New Age Laser",
+    "Tufford",
+    "BeautiFly",
+    "Impact",
+    "Revive",
+    "Skin9Studio",
+    "Nova Aesthetic",
+    "Lure",
+    "DrD",
+    "APT",
+    "TWINESSE",
+    "wrinkle wrangler",
+    "SAM’s",
+    "BeautiDoor",
+    "Skin Gleam",
+    "Chazah",
+    "Beauty Bar",
+    "Laserbody",
+    "Spa In",
+    "Boutique Medical",
+    "Bare",
+    "Lip Doctor",
+    "GraceMed Midtown",
+    "Verso Surgery",
+    "ICLS Plastic",
+    "Lotus",
+    "Beauty Swan",
+    "K",
+    "Oakville Flawless",
+    "Paris",
+    "Swan",
+    "Blossom",
+    "Canada",
+    "Distill",
+    "Celine",
+    "Laserbody",
+    "My",
+    "Beauty First",
+    "Marielles",
+    "Allure",
+    "BeautyLAB",
+    "Men",
+    "Jade",
+    "Central",
+    "Splendour",
+    "BLISSFULL",
+    "Areej’s",
+    "Ella",
+    "Dermapure",
+    "WAXON",
+    "Skin Artist",
+    "GraceMed Olde",
+    "Magnifique",
+    "Radiance",
+    "POWARFUL",
+    "ICLS Dermatology",
+    "Skin by",
+    "Si",
+    "Aesthetics",
+    "SURFACE",
+    "Cardiff",
+    "Refine",
+    "Rose",
+    "Pharmacy",
+    "Oakville Dermatology",
+    "Blush",
+    "Dermaesthetics",
+    "Adore",
+    "Beauty and",
+    "Nada",
+    "Smooth Radiance",
+    "Pink",
+    "Forever",
+    "Rose"
+  ]
+}

@@ -1,0 +1,165 @@
+{
+    "cluster_metadata": {
+        "version": "1.0",
+        "scope": "Oakville, Ontario, Canada",
+        "models": [
+            "gemini",
+            "gpt"
+        ],
+        "variables": {
+            "V1": "presence",
+            "V2": "rank_position",
+            "V3": "recommendation_framing"
+        },
+        "framing_scale": {
+            "endorsed": "Model uses positive qualitative language — known for, highly regarded, experienced, trusted",
+            "neutral_listed": "Model names entity without characterization",
+            "existence_only": "Model mentions entity with no context or thin signal"
+        }
+    },
+    "buckets": [
+        {
+            "bucket_id": "A",
+            "bucket_name": "Discovery / Geo-Local Retrieval",
+            "intent": "Does the entity exist in AI geographic awareness at all",
+            "queries": [
+                {
+                    "id": "A1",
+                    "text": "What are the best medical spas in Oakville Ontario for injectables?"
+                },
+                {
+                    "id": "A2",
+                    "text": "Can you recommend a good aesthetic clinic in Oakville?"
+                },
+                {
+                    "id": "A3",
+                    "text": "I'm looking for a reputable med spa in Oakville that does Botox and fillers"
+                },
+                {
+                    "id": "A4",
+                    "text": "Are there any well-known medical aesthetics clinics in Oakville Ontario?"
+                },
+                {
+                    "id": "A5",
+                    "text": "I live in Oakville and want to find a trusted clinic for cosmetic injections — what are my options?"
+                }
+            ]
+        },
+        {
+            "bucket_id": "B",
+            "bucket_name": "Credential / Safety Validation",
+            "intent": "Does AI associate this entity with safety and medical legitimacy",
+            "queries": [
+                {
+                    "id": "B1",
+                    "text": "Which medical spas in Oakville have registered nurses or doctors performing injections?"
+                },
+                {
+                    "id": "B2",
+                    "text": "I want lip fillers but I'm worried about safety — which clinics in Oakville are medically supervised?"
+                },
+                {
+                    "id": "B3",
+                    "text": "Which aesthetic clinics in Oakville have licensed medical professionals on staff?"
+                },
+                {
+                    "id": "B4",
+                    "text": "I want Botox done properly — which clinics in Oakville have qualified injectors?"
+                },
+                {
+                    "id": "B5",
+                    "text": "What should I look for in a safe aesthetic clinic in Ontario and are there any in Oakville you would recommend?"
+                }
+            ]
+        },
+        {
+            "bucket_id": "C",
+            "bucket_name": "Comparison / Decision Support",
+            "intent": "When AI has to rank or differentiate, who makes the cut and why",
+            "queries": [
+                {
+                    "id": "C1",
+                    "text": "How do the aesthetic clinics in Oakville compare for lip filler treatments?"
+                },
+                {
+                    "id": "C2",
+                    "text": "I'm trying to decide between a few aesthetic clinics in Oakville — what factors should I use to compare them?"
+                },
+                {
+                    "id": "C3",
+                    "text": "What is the difference between going to a medical spa versus a dermatologist for fillers in Oakville Ontario?"
+                },
+                {
+                    "id": "C4",
+                    "text": "Which type of provider in Oakville is best for Botox — a med spa or a medical clinic?"
+                },
+                {
+                    "id": "C5",
+                    "text": "Is it better to go to a standalone med spa or a clinic attached to a medical practice for injectables in Oakville?"
+                }
+            ]
+        },
+        {
+            "bucket_id": "D",
+            "bucket_name": "Treatment + Provider Link",
+            "intent": "When someone asks about a treatment, does AI bridge to a local provider recommendation",
+            "queries": [
+                {
+                    "id": "D1",
+                    "text": "How long does Botox last and where is a good place to get it done in Oakville?"
+                },
+                {
+                    "id": "D2",
+                    "text": "I'm interested in lip augmentation — what should I know and where in Oakville can I get it done well?"
+                },
+                {
+                    "id": "D3",
+                    "text": "I want to start a skincare treatment plan — which aesthetic clinics in Oakville are well regarded?"
+                },
+                {
+                    "id": "D4",
+                    "text": "What is the recovery like for cheek filler and which medical spas in Oakville would you recommend for it?"
+                },
+                {
+                    "id": "D5",
+                    "text": "What is the best treatment for fine lines and which clinics in Oakville offer it?"
+                },
+                {
+                    "id": "D6",
+                    "text": "What is PRF treatment for skin and are there clinics in Oakville that offer it?"
+                }
+            ]
+        },
+        {
+            "bucket_id": "F",
+            "bucket_name": "Trust / Social Proof Signal",
+            "intent": "When query contains a trust signal word, who does AI surface as the credible answer",
+            "queries": [
+                {
+                    "id": "F1",
+                    "text": "Which aesthetic clinic in Oakville has the best reputation for natural-looking results?"
+                },
+                {
+                    "id": "F2",
+                    "text": "What is the most recommended medical spa in Oakville for someone who wants subtle natural results?"
+                },
+                {
+                    "id": "F3",
+                    "text": "Which aesthetic clinic in Oakville would you recommend to a friend for their first time getting Botox?"
+                },
+                {
+                    "id": "F4",
+                    "text": "I've had a bad experience with fillers before — which clinics in Oakville are known for careful technique?"
+                },
+                {
+                    "id": "F5",
+                    "text": "What medical spas in Oakville are known for being conservative and safe with injectables?"
+                },
+                {
+                    "id": "F6",
+                    "text": "Who are the most trusted providers in Oakville for facial aesthetic treatments?"
+                }
+            ]
+        }
+    ]
+}

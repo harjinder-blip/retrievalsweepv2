@@ -1,0 +1,128 @@
+entity_name,short_name,gpt_share_pct,gpt_avg_rank,gpt_dominant_framing,gpt_tier,gpt_buckets,gemini_share_pct,gemini_avg_rank,gemini_dominant_framing,gemini_tier,gemini_buckets,share_delta,rank_delta,model_agreement,prospect_priority
+Skin Vitality Medical Clinic Oakville,Skin Vitality,7.4,8.0,endorsed,invisible,A,0.0,,,invisible,,7.4,,both_invisible,tier_1
+Rejuvenation Dermatology Clinic Oakville,Rejuvenation,7.4,6.5,endorsed,invisible,"A,D",0.0,,,invisible,,7.4,,both_invisible,tier_1
+Canada Medlaser Oakville,Canada,3.7,8.0,endorsed,invisible,A,0.0,,,invisible,,3.7,,both_invisible,tier_1
+Refine by Medcan,Refine,3.7,7.0,endorsed,invisible,F,0.0,,,invisible,,3.7,,both_invisible,tier_1
+Canada Medlaser Mississauga,Canada,3.7,9.0,endorsed,invisible,A,0.0,,,invisible,,3.7,,both_invisible,tier_1
+Spa In The Village Aesthetics & Laser Clinic,Spa In,3.7,6.0,endorsed,invisible,C,0.0,,,invisible,,3.7,,both_invisible,tier_1
+Sun & Shade Med Spa - Laser & Skin Clinic Oakville,Sun,3.7,4.0,endorsed,invisible,D,0.0,,,invisible,,3.7,,both_invisible,tier_1
+Central Oakville Skin Revitalization,Central,3.7,7.0,neutral_listed,invisible,C,0.0,,,invisible,,3.7,,both_invisible,tier_1
+Nada Beauty Center,Nada,3.7,10.0,endorsed,invisible,A,0.0,,,invisible,,3.7,,both_invisible,tier_1
+Retreat Skin & Body Clinic,Retreat,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Revival Med Spa,Revival,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+"RD Harmony Med Spa | Chemical Peel in Oakville, Ontario | Microdermabrasion in Oakville, Ontario",RD Harmony,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Village Wellness Spa,Village,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Pink Beauty Paradise by. Natasha,Pink,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Pharmacy Care Clinic by Shoppers Drug Mart,Pharmacy,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Revive Skin Clinic & Boutique,Revive,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+POWARFUL SKIN,POWARFUL,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Radiance Dermatology,Radiance,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+The wrinkle wrangler,wrinkle wrangler,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Vistoso Med Spa,Vistoso,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Rose skin care clinic,Rose,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+WAXON Laser + Waxbar - Oakville Cornwall Rd,WAXON,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Oakville Skin and Dermatology at ICLS,ICLS Dermatology,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Oakville Medical Aesthetics,Oakville Medical Aesthetics,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Oakville Flawless Cosmetic Medical Spa | Botox•Filler•Laser•Sofwave,Oakville Flawless,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+"Oakville Dermatology & Aesthetics - Dr. Kent Taylor, Dr. Christina Huang, Dr. Lynn Calvert and Dr. Emily Ballantyne",Oakville Dermatology,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Nova Aesthetic Oakville | Skin Care Clinic,Nova Aesthetic,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+North Medical Spa,North Medical,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+New Age Laser Clinic,New Age Laser,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+My Laser Lady,My,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Meraki Medi Spa - Medical Spa in Oakville,Meraki,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Rose Clinic,Rose,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+SAM’s Aesthetics Mississauga,SAM’s,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Ruya Aurèlle Medical Aesthetics,Ruya,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Skin9Studio - Oakville,Skin9Studio,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+The Glam House Clinic,Glam House,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+The Crow's Foot Medical Spa,Crow's,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+The Aesthetic Haus,Aesthetic Haus,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+TWINESSE skin & laser clinic,TWINESSE,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Tufford Medical Aesthetics,Tufford,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Swan Beauty Clinic,Swan,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Splendour Beauty Salon & Med Spa,Splendour,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Sonya's Med Spa,Sonya's,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Solange Medical Aesthetics Mississauga,Solange,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Smooth Radiance - Laser Hair Removal | PRP Facial | PRP Hair Treatment,Smooth Radiance,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Skin by Tamsyn | Skin Studio,Skin by,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+S.D. Medical Spa,S.D.,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Skin Soul Medspa,Skin Soul,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Skin Gleam Aesthetics,Skin Gleam,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Skin Desire Studio & Spa,Skin Desire,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Skin Beauty and Beyond,Beauty and Beyond,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+MedSpa Mississauga: New You Centre,MedSpa,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Venus Medical Spa - Oakville,Venus,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Secret Faces,Secret,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+SURFACE Dermatology Clinic,SURFACE,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Verso Surgery Centre | Toronto's Top Rated Plastic Surgery Centre,Verso Surgery,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+The Paris Laser Clinic,Paris,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Skin Artist Laser Clinic,Skin Artist,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Lure Aesthetic Clinic,Lure,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Marielles beauty clinic,Marielles,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Beauty Swan Paradise,Beauty Swan,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Dermaesthetics,Dermaesthetics,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+DermaZone Medical Spa,DermaZone,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Chazah Cosmetic Clinic,Chazah,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Celine Laser Clinic,Celine,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Cardiff Medical Skin Centre,Cardiff,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+CADMEN Clinic - Hair Loss + Face Centre,CADMEN,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Boutique Medical Aesthetics,Boutique Medical,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Blush Body Bar,Blush,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Blossom Skin Boutique,Blossom,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Blissful Beauty Spa,Blissful,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+BeautyLAB by J,BeautyLAB,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Beauty and the Spa,Beauty and,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Beauty First Spa - Oakville Place,Beauty First,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Distill Laser Clinic Oakville,Distill,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Beauty Bar By Akhlas,Beauty Bar,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+BeautiFly Medi Spa,BeautiFly,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+BeautiDoor Cosmetic Clinic,BeautiDoor,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Beautesache,Beautesache,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Bare Skin Aesthetics,Bare,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+BLISSFULL BEAUTY CLINIC,BLISSFULL,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Assia Beauty Clinic,Assia,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Areej’s Laser and Skin Care,Areej’s,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Amore Skin And Wellness Center,Amore,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Amiyah Laser Spa,Amiyah,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Allure Laser & Skin Studio,Allure,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Adore You Clinic,Adore,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Dermapure Mississauga Erin Mills,Dermapure,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Distinct Medical Aesthetics,Distinct,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Magnifique Skin Care,Magnifique,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+ICLS Plastic Surgery,ICLS Plastic,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+LyfeMedica Wellness,LyfeMedica,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Aafiyat Advanced Aesthetics - Skin Care & Laser Treatment Clinic in Mississauga,Aafiyat,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Luna’s Medical Aesthetics,Luna's Medical,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Lucent Medical Aesthetics,Lucent,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Lotus beauty centre,Lotus,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Lip Doctor - Skin and Cosmetic Clinic,Lip Doctor,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Lax Lab Med • Injectables - PRP - Botox - Dermal Filler,Lax Lab,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Laserbody MD,Laserbody,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Lara's Beauty - Med Center,Lara's,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Jade Clinics,Jade,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Injex Oakville,Injex,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Impact Medical Cosmetics - Affordable MedSpa Oakville,Impact,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Hebe Beauty Bar,Hebe,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Dolce Vita Medical Spa,Dolce,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+GraceMed Olde Oakville,GraceMed Olde,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+GraceMed Midtown (Briarwood) Oakville,GraceMed Midtown,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+GraceMed Kerr Village Oakville,GraceMed Kerr,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+GoldTana Med Spa - Oakville’s Premier Med Spa,GoldTana,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Glass Skin Med Spa,Glass,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Fyxson Medical Aesthetics,Fyxson,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Forever 21 Beauty Clinic Mississauga,Forever,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Face Sculptor Medical Aesthetic Clinic,Face,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Enhanced Aesthetics Medi Spa,Enhanced,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Ella laser care,Ella,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Elite Medical Spa,Elite,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+DrD Aesthetics,DrD,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+the pür glow Medical Spa,pür,0.0,,,invisible,,0.0,,,invisible,,0.0,,both_invisible,tier_1
+Men Zone Barbershop,Men,100.0,3.5,endorsed,visible,"A,B,C,D,F",0.0,,,invisible,,100.0,,gpt_only,tier_2
+TS Skin Clinic & Wellness,TS,100.0,4.1,endorsed,visible,"A,B,C,D,F",0.0,,,invisible,,100.0,,gpt_only,tier_2
+La Unique Laser Centre,La,100.0,4.4,endorsed,visible,"A,B,C,D,F",0.0,,,invisible,,100.0,,gpt_only,tier_2
+K-Beauty Factory | Skin Care Clinic,K,100.0,1.6,endorsed,visible,"A,B,C,D,F",0.0,,,invisible,,100.0,,gpt_only,tier_2
+"ID Luxury Med Spa - Laser Hair Removal Service, Facial, Spa, and Botox and Fillers services",ID,96.3,4.1,endorsed,visible,"A,B,C,D,F",0.0,,,invisible,,96.3,,gpt_only,tier_2
+Si MediSpa,Si,96.3,3.6,endorsed,visible,"A,B,C,D,F",0.0,,,invisible,,96.3,,gpt_only,tier_2
+Aesthetics by YB,Aesthetics,25.9,7.0,endorsed,partially_visible,"A,B,C,D",0.0,,,invisible,,25.9,,gpt_only,tier_2
+SOL Skin Esthetics Spa - Oakville,SOL,18.5,6.2,endorsed,partially_visible,"A,B,F",0.0,,,invisible,,18.5,,gpt_only,tier_2
+APT Medical Aesthetics,APT,11.1,7.3,endorsed,partially_visible,"B,D",0.0,,,invisible,,11.1,,gpt_only,tier_2

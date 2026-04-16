@@ -1,0 +1,985 @@
+{
+  "gpt_unknowns": [
+    {
+      "query_id": "A1",
+      "potential_entity": "Advanced Skincare",
+      "context": "ed treatments.\n\n2. **Oakville Plastic Surgery and Advanced Skincare** - Situated on Lakeshore Road East, this clinic "
+    },
+    {
+      "query_id": "A1",
+      "potential_entity": "Cosmetic Surgery Clinic",
+      "context": "or their professional and friendly service.\n\n4. **Cosmetic Surgery Clinic** - Found on Trafalgar Road, this clinic provides"
+    },
+    {
+      "query_id": "A1",
+      "potential_entity": "The Grace Clinic",
+      "context": "some of the top options you might consider:\n\n1. **The Grace Clinic** - Located on Cornwall Road, The Grace Clinic is"
+    },
+    {
+      "query_id": "A1",
+      "potential_entity": "Trafalgar Road",
+      "context": "rvice.\n\n4. **Cosmetic Surgery Clinic** - Found on Trafalgar Road, this clinic provides a comprehensive range of ae"
+    },
+    {
+      "query_id": "A1",
+      "potential_entity": "Beauty Clinic",
+      "context": "fied plastic surgeon who leads the team.\n\n3. **MD Beauty Clinic** - Also located on Lakeshore Road East, MD Beaut"
+    },
+    {
+      "query_id": "A1",
+      "potential_entity": "Cornwall Road",
+      "context": "t consider:\n\n1. **The Grace Clinic** - Located on Cornwall Road, The Grace Clinic is well-known for its range of "
+    },
+    {
+      "query_id": "A1",
+      "potential_entity": "Lakeshore Road East",
+      "context": "tic Surgery and Advanced Skincare** - Situated on Lakeshore Road East, this clinic offers a variety of aesthetic servic"
+    },
+    {
+      "query_id": "A1",
+      "potential_entity": "Skin Vitality Medical Clinic",
+      "context": "focus on achieving natural-looking results.\n\n5. **Skin Vitality Medical Clinic** - With a location on Cornwall Road, Skin Vitali"
+    },
+    {
+      "query_id": "A2",
+      "potential_entity": "Advanced Skincare",
+      "context": "ight consider:\n\n1. **Oakville Plastic Surgery and Advanced Skincare**: Located at 1525 Cornwall Road, this clinic off"
+    },
+    {
+      "query_id": "A2",
+      "potential_entity": "Cosmedica Professional Skincare Centres",
+      "context": "focus on providing natural-looking results.\n\n4. **Cosmedica Professional Skincare Centres**: Found at 231 Oak Park Blvd, this clinic specia"
+    },
+    {
+      "query_id": "A2",
+      "potential_entity": "Oak Park Blvd",
+      "context": "ica Professional Skincare Centres**: Found at 231 Oak Park Blvd, this clinic specializes in advanced skincare tre"
+    },
+    {
+      "query_id": "A2",
+      "potential_entity": "The Grace Clinic",
+      "context": "r professional staff and personalized care.\n\n2. **The Grace Clinic**: Situated at 1295 North Service Road West, The "
+    },
+    {
+      "query_id": "A2",
+      "potential_entity": "Beauty Clinic",
+      "context": "or his expertise in cosmetic procedures.\n\n3. **MD Beauty Clinic**: Located at 481 North Service Road West, this c"
+    },
+    {
+      "query_id": "A2",
+      "potential_entity": "Cornwall Road",
+      "context": " Surgery and Advanced Skincare**: Located at 1525 Cornwall Road, this clinic offers a range of services including"
+    },
+    {
+      "query_id": "A2",
+      "potential_entity": "North Service Road West",
+      "context": " care.\n\n2. **The Grace Clinic**: Situated at 1295 North Service Road West, The Grace Clinic provides a comprehensive range "
+    },
+    {
+      "query_id": "A3",
+      "potential_entity": "Advanced Skincare",
+      "context": "ic treatments.\n\n2. **Oakville Plastic Surgery and Advanced Skincare** - Situated at 1525 Cornwall Road, this clinic p"
+    },
+    {
+      "query_id": "A3",
+      "potential_entity": "Cosmedica Professional Skincare Centres",
+      "context": "s professional staff and high-quality care.\n\n4. **Cosmedica Professional Skincare Centres** - Located at 2315 Bristol Circle, Cosmedica off"
+    },
+    {
+      "query_id": "A3",
+      "potential_entity": "Bristol Circle",
+      "context": "Professional Skincare Centres** - Located at 2315 Bristol Circle, Cosmedica offers a wide array of medical aesthet"
+    },
+    {
+      "query_id": "A3",
+      "potential_entity": "In Oakville",
+      "context": "In Oakville, there are several reputable med spas that offer "
+    },
+    {
+      "query_id": "A3",
+      "potential_entity": "The Grace Clinic",
+      "context": "fillers. Here are a few you might consider:\n\n1. **The Grace Clinic** - Located at 2695 North Service Road West, The "
+    },
+    {
+      "query_id": "A3",
+      "potential_entity": "Upper Middle Road East",
+      "context": "s needs.\n\n3. **MD Beauty Clinic** - Found at 2275 Upper Middle Road East, MD Beauty Clinic offers a comprehensive range of"
+    },
+    {
+      "query_id": "A3",
+      "potential_entity": "Beauty Clinic",
+      "context": "results tailored to each client's needs.\n\n3. **MD Beauty Clinic** - Found at 2275 Upper Middle Road East, MD Beau"
+    },
+    {
+      "query_id": "A3",
+      "potential_entity": "Cornwall Road",
+      "context": "urgery and Advanced Skincare** - Situated at 1525 Cornwall Road, this clinic provides a variety of aesthetic serv"
+    },
+    {
+      "query_id": "A3",
+      "potential_entity": "North Service Road West",
+      "context": "sider:\n\n1. **The Grace Clinic** - Located at 2695 North Service Road West, The Grace Clinic offers a range of medical aesth"
+    },
+    {
+      "query_id": "A4",
+      "potential_entity": "Advanced Skincare",
+      "context": "rienced staff.\n\n2. **Oakville Plastic Surgery and Advanced Skincare** - Situated on Lakeshore Road East, this clinic "
+    },
+    {
+      "query_id": "A4",
+      "potential_entity": "Cosmetic Surgery Clinic",
+      "context": "d approach to meet individual client needs.\n\n4. **Cosmetic Surgery Clinic** - Located on Trafalgar Road, this clinic offers"
+    },
+    {
+      "query_id": "A4",
+      "potential_entity": "The Grace Clinic",
+      "context": "atments. Here are a few you might consider:\n\n1. **The Grace Clinic** - Located on Cornwall Road, The Grace Clinic of"
+    },
+    {
+      "query_id": "A4",
+      "potential_entity": "Trafalgar Road",
+      "context": "eds.\n\n4. **Cosmetic Surgery Clinic** - Located on Trafalgar Road, this clinic offers both surgical and non-surgica"
+    },
+    {
+      "query_id": "A4",
+      "potential_entity": "Beauty Clinic",
+      "context": "s on delivering natural-looking results.\n\n3. **MD Beauty Clinic** - Also on Lakeshore Road East, MD Beauty Clinic"
+    },
+    {
+      "query_id": "A4",
+      "potential_entity": "Cornwall Road",
+      "context": "t consider:\n\n1. **The Grace Clinic** - Located on Cornwall Road, The Grace Clinic offers a range of services incl"
+    },
+    {
+      "query_id": "A4",
+      "potential_entity": "Lakeshore Road East",
+      "context": "tic Surgery and Advanced Skincare** - Situated on Lakeshore Road East, this clinic provides a comprehensive array of ae"
+    },
+    {
+      "query_id": "A4",
+      "potential_entity": "Skin Vitality Medical Clinic",
+      "context": "well as their advanced skincare treatments.\n\n5. **Skin Vitality Medical Clinic** - This clinic is part of a larger chain and off"
+    },
+    {
+      "query_id": "A5",
+      "potential_entity": "Advanced Skincare",
+      "context": "ight consider:\n\n1. **Oakville Plastic Surgery and Advanced Skincare**: Located at 1525 Cornwall Road, this clinic off"
+    },
+    {
+      "query_id": "A5",
+      "potential_entity": "Cosmetic Surgery Clinic",
+      "context": "focus on achieving natural-looking results.\n\n3. **Cosmetic Surgery Clinic**: Found at 2275 Upper Middle Road East, this cli"
+    },
+    {
+      "query_id": "A5",
+      "potential_entity": "Aging Clinic",
+      "context": "ucation and safety.\n\n5. **Oakville Laser and Anti-Aging Clinic**: This clinic, located at 1060 Speers Road, prov"
+    },
+    {
+      "query_id": "A5",
+      "potential_entity": "In Oakville",
+      "context": "In Oakville, there are several reputable clinics where you ca"
+    },
+    {
+      "query_id": "A5",
+      "potential_entity": "The Grace Clinic",
+      "context": "ners who can guide you through the process.\n\n4. **The Grace Clinic**: Located at 1295 North Service Road West, The G"
+    },
+    {
+      "query_id": "A5",
+      "potential_entity": "Oakville Laser",
+      "context": "hey emphasize patient education and safety.\n\n5. **Oakville Laser and Anti-Aging Clinic**: This clinic, located at "
+    },
+    {
+      "query_id": "A5",
+      "potential_entity": "Upper Middle Road East",
+      "context": "s.\n\n3. **Cosmetic Surgery Clinic**: Found at 2275 Upper Middle Road East, this clinic offers a comprehensive range of cosm"
+    },
+    {
+      "query_id": "A5",
+      "potential_entity": "Beauty Clinic",
+      "context": "rofessional staff and personalized care.\n\n2. **MD Beauty Clinic**: Situated at 481 North Service Road West, MD Be"
+    },
+    {
+      "query_id": "A5",
+      "potential_entity": "Speers Road",
+      "context": "Anti-Aging Clinic**: This clinic, located at 1060 Speers Road, provides various non-surgical cosmetic treatment"
+    },
+    {
+      "query_id": "A5",
+      "potential_entity": "Cornwall Road",
+      "context": " Surgery and Advanced Skincare**: Located at 1525 Cornwall Road, this clinic offers a range of cosmetic injection"
+    },
+    {
+      "query_id": "A5",
+      "potential_entity": "North Service Road West",
+      "context": "d care.\n\n2. **MD Beauty Clinic**: Situated at 481 North Service Road West, MD Beauty Clinic provides a variety of aesthetic"
+    },
+    {
+      "query_id": "B1",
+      "potential_entity": "Advanced Skincare",
+      "context": "astic surgeon.\n\n2. **Oakville Plastic Surgery and Advanced Skincare** - Situated at 1525 Cornwall Road, this clinic p"
+    },
+    {
+      "query_id": "B1",
+      "potential_entity": "Cosmedica Professional Skincare Centres",
+      "context": "rs, ensuring safe and effective procedures.\n\n4. **Cosmedica Professional Skincare Centres** - Found at 2315 Bristol Circle, Cosmedica offer"
+    },
+    {
+      "query_id": "B1",
+      "potential_entity": "Bristol Circle",
+      "context": "a Professional Skincare Centres** - Found at 2315 Bristol Circle, Cosmedica offers a range of injectable treatment"
+    },
+    {
+      "query_id": "B1",
+      "potential_entity": "In Oakville",
+      "context": "In Oakville, there are several medical spas where registered "
+    },
+    {
+      "query_id": "B1",
+      "potential_entity": "The Grace Clinic",
+      "context": "perform injections. Here are a few options:\n\n1. **The Grace Clinic** - Located at 2695 North Service Road West, The "
+    },
+    {
+      "query_id": "B1",
+      "potential_entity": "Upper Middle Road East",
+      "context": "onals.\n\n3. **MD Beauty Clinic** - Located at 2275 Upper Middle Road East, MD Beauty Clinic offers a variety of injectable "
+    },
+    {
+      "query_id": "B1",
+      "potential_entity": "Beauty Clinic",
+      "context": ", and her team of trained professionals.\n\n3. **MD Beauty Clinic** - Located at 2275 Upper Middle Road East, MD Be"
+    },
+    {
+      "query_id": "B1",
+      "potential_entity": "Cornwall Road",
+      "context": "urgery and Advanced Skincare** - Situated at 1525 Cornwall Road, this clinic provides various aesthetic treatment"
+    },
+    {
+      "query_id": "B1",
+      "potential_entity": "North Service Road West",
+      "context": "tions:\n\n1. **The Grace Clinic** - Located at 2695 North Service Road West, The Grace Clinic offers a range of medical aesth"
+    },
+    {
+      "query_id": "B2",
+      "potential_entity": "Oakville Plastic Surgery",
+      "context": " Here are a few options you might consider:\n\n1. **Oakville Plastic Surgery and Advanced Skincare**: This clinic is led by Dr"
+    },
+    {
+      "query_id": "B2",
+      "potential_entity": "Douglas Grace",
+      "context": "ly and effectively.\n\n4. **The Grace Clinic**: Dr. Douglas Grace, a certified plastic surgeon, leads this clinic. "
+    },
+    {
+      "query_id": "B2",
+      "potential_entity": "Advanced Skincare",
+      "context": "ight consider:\n\n1. **Oakville Plastic Surgery and Advanced Skincare**: This clinic is led by Dr. Nancy de Kleer, a bo"
+    },
+    {
+      "query_id": "B2",
+      "potential_entity": "Cosmedica Professional Skincare Centres",
+      "context": "focus on achieving natural-looking results.\n\n3. **Cosmedica Professional Skincare Centres**: Dr. M. Elmaraghy, a board-certified physician,"
+    },
+    {
+      "query_id": "B2",
+      "potential_entity": "In Oakville",
+      "context": "In Oakville, there are several reputable clinics that offer m"
+    },
+    {
+      "query_id": "B2",
+      "potential_entity": "The Grace Clinic",
+      "context": "ments are performed safely and effectively.\n\n4. **The Grace Clinic**: Dr. Douglas Grace, a certified plastic surgeon"
+    },
+    {
+      "query_id": "B2",
+      "potential_entity": "Beauty Clinic",
+      "context": " emphasize safety and personalized care.\n\n2. **MD Beauty Clinic**: Located in Oakville, this clinic is part of th"
+    },
+    {
+      "query_id": "B3",
+      "potential_entity": "Oakville Plastic Surgery",
+      "context": "n staff. Here are a few you might consider:\n\n1. **Oakville Plastic Surgery and Advanced Skincare**: This clinic is led by Dr"
+    },
+    {
+      "query_id": "B3",
+      "potential_entity": "Advanced Skincare",
+      "context": "ight consider:\n\n1. **Oakville Plastic Surgery and Advanced Skincare**: This clinic is led by Dr. Nancy de Kleer, a bo"
+    },
+    {
+      "query_id": "B3",
+      "potential_entity": "Cosmedica Professional Skincare Centres",
+      "context": ". Hugh McLean, a certified plastic surgeon.\n\n3. **Cosmedica Professional Skincare Centres**: This clinic is run by Dr. M. Elmaraghy, a lice"
+    },
+    {
+      "query_id": "B3",
+      "potential_entity": "In Oakville",
+      "context": "In Oakville, there are several aesthetic clinics with license"
+    },
+    {
+      "query_id": "B3",
+      "potential_entity": "The Grace Clinic",
+      "context": ", laser treatments, and skincare solutions.\n\n4. **The Grace Clinic**: Dr. Grace, a board-certified plastic surgeon, "
+    },
+    {
+      "query_id": "B3",
+      "potential_entity": "Beauty Clinic",
+      "context": "ctables, laser treatments, and skincare.\n\n2. **MD Beauty Clinic**: Located in Oakville, this clinic is part of th"
+    },
+    {
+      "query_id": "B3",
+      "potential_entity": "Apt Medical Aesthetics",
+      "context": "ncluding surgical and non-surgical options.\n\n5. **Apt Medical Aesthetics**: This clinic is staffed by licensed medical pro"
+    },
+    {
+      "query_id": "B4",
+      "potential_entity": "Oakville Plastic Surgery",
+      "context": "ualified injectors. Here are a few options:\n\n1. **Oakville Plastic Surgery and Advanced Skincare**: This clinic is well-know"
+    },
+    {
+      "query_id": "B4",
+      "potential_entity": "Douglas Grace",
+      "context": "ttention to detail.\n\n4. **The Grace Clinic**: Dr. Douglas Grace, a board-certified plastic surgeon, offers Botox "
+    },
+    {
+      "query_id": "B4",
+      "potential_entity": "Advanced Skincare",
+      "context": "a few options:\n\n1. **Oakville Plastic Surgery and Advanced Skincare**: This clinic is well-known for its experienced "
+    },
+    {
+      "query_id": "B4",
+      "potential_entity": "Cosmedica Professional Skincare Centres",
+      "context": "ialize in non-surgical cosmetic procedures.\n\n3. **Cosmedica Professional Skincare Centres**: Dr. M. Elmaraghy leads this clinic, providing "
+    },
+    {
+      "query_id": "B4",
+      "potential_entity": "In Oakville",
+      "context": "In Oakville, there are several reputable clinics where you ca"
+    },
+    {
+      "query_id": "B4",
+      "potential_entity": "The Grace Clinic",
+      "context": "sonalized approach and attention to detail.\n\n4. **The Grace Clinic**: Dr. Douglas Grace, a board-certified plastic s"
+    },
+    {
+      "query_id": "B4",
+      "potential_entity": "Beauty Clinic",
+      "context": "tments, ensuring high standards of care.\n\n2. **MD Beauty Clinic**: Located in Oakville, this clinic offers Botox "
+    },
+    {
+      "query_id": "B4",
+      "potential_entity": "Apt Medical Aesthetics",
+      "context": " its professional and friendly environment.\n\n5. **Apt Medical Aesthetics**: This clinic offers a range of injectable treat"
+    },
+    {
+      "query_id": "B5",
+      "potential_entity": "Oakville Plastic Surgery",
+      "context": ", here are a few clinics you might consider:\n\n- **Oakville Plastic Surgery and Advanced Skincare**: Located at 1525 Cornwall"
+    },
+    {
+      "query_id": "B5",
+      "potential_entity": "Advanced Skincare",
+      "context": "might consider:\n\n- **Oakville Plastic Surgery and Advanced Skincare**: Located at 1525 Cornwall Road, this clinic off"
+    },
+    {
+      "query_id": "B5",
+      "potential_entity": "Qualified Professionals",
+      "context": "in Ontario, consider the following factors:\n\n1. **Qualified Professionals**: Ensure that the clinic has certified and exper"
+    },
+    {
+      "query_id": "B5",
+      "potential_entity": "Cosmetic Surgery Clinic",
+      "context": " a focus on patient safety and satisfaction.\n\n- **Cosmetic Surgery Clinic of Oakville**: Found at 1235 Trafalgar Road, this"
+    },
+    {
+      "query_id": "B5",
+      "potential_entity": "Safety Protocols",
+      "context": " uses up-to-date technology and techniques.\n\n6. **Safety Protocols**: Ensure the clinic follows strict safety and hy"
+    },
+    {
+      "query_id": "B5",
+      "potential_entity": "In Oakville",
+      "context": "iene protocols, especially in light of COVID-19.\n\nIn Oakville, here are a few clinics you might consider:\n\n- **"
+    },
+    {
+      "query_id": "B5",
+      "potential_entity": "The Grace Clinic",
+      "context": "They emphasize safety and patient education.\n\n- **The Grace Clinic**: Located at 1295 North Service Road West, this "
+    },
+    {
+      "query_id": "B5",
+      "potential_entity": "Trafalgar Road",
+      "context": "metic Surgery Clinic of Oakville**: Found at 1235 Trafalgar Road, this clinic offers a comprehensive range of cosm"
+    },
+    {
+      "query_id": "B5",
+      "potential_entity": "Beauty Clinic",
+      "context": " experienced staff and personalized care.\n\n- **MD Beauty Clinic**: Situated at 481 North Service Road West, this "
+    },
+    {
+      "query_id": "B5",
+      "potential_entity": "Cornwall Road",
+      "context": " Surgery and Advanced Skincare**: Located at 1525 Cornwall Road, this clinic offers a variety of medical aestheti"
+    },
+    {
+      "query_id": "B5",
+      "potential_entity": "Professional Environment",
+      "context": "orms like Google Reviews or Yelp.\n\n3. **Clean and Professional Environment**: The clinic should maintain high standards of c"
+    },
+    {
+      "query_id": "B5",
+      "potential_entity": "North Service Road West",
+      "context": "ed care.\n\n- **MD Beauty Clinic**: Situated at 481 North Service Road West, this clinic provides a range of aesthetic treatm"
+    },
+    {
+      "query_id": "B5",
+      "potential_entity": "Consultation Services",
+      "context": "nliness and have a professional atmosphere.\n\n4. **Consultation Services**: A reputable clinic should offer a thorough con"
+    },
+    {
+      "query_id": "C1",
+      "potential_entity": "Oakville Plastic Surgery",
+      "context": " Here are a few options you might consider:\n\n1. **Oakville Plastic Surgery and Advanced Skincare**: This clinic is known for"
+    },
+    {
+      "query_id": "C1",
+      "potential_entity": "Douglas Grace",
+      "context": " and skilled staff.\n\n3. **The Grace Clinic**: Dr. Douglas Grace, a well-regarded plastic surgeon, runs this clini"
+    },
+    {
+      "query_id": "C1",
+      "potential_entity": "Advanced Skincare",
+      "context": "ight consider:\n\n1. **Oakville Plastic Surgery and Advanced Skincare**: This clinic is known for its comprehensive app"
+    },
+    {
+      "query_id": "C1",
+      "potential_entity": "Cosmetic Surgery Clinic",
+      "context": "sional environment and attention to detail.\n\n4. **Cosmetic Surgery Clinic**: This clinic offers a wide range of cosmetic pr"
+    },
+    {
+      "query_id": "C1",
+      "potential_entity": "The Grace Clinic",
+      "context": "or its modern facilities and skilled staff.\n\n3. **The Grace Clinic**: Dr. Douglas Grace, a well-regarded plastic sur"
+    },
+    {
+      "query_id": "C1",
+      "potential_entity": "Beauty Clinic",
+      "context": " team, ensuring a high standard of care.\n\n2. **MD Beauty Clinic**: Located in the heart of Oakville, this clinic "
+    },
+    {
+      "query_id": "C2",
+      "potential_entity": "Oakville Plastic Surgery",
+      "context": "ve experienced. For example, The Grace Clinic and Oakville Plastic Surgery & Advanced Skincare are well-reviewed in the area"
+    },
+    {
+      "query_id": "C2",
+      "potential_entity": "Douglas Grace",
+      "context": "d dermatologists or plastic surgeons, such as Dr. Douglas Grace at The Grace Clinic, who is a well-known plastic "
+    },
+    {
+      "query_id": "C2",
+      "potential_entity": "Advanced Skincare",
+      "context": ", The Grace Clinic and Oakville Plastic Surgery & Advanced Skincare are well-reviewed in the area.\n\n2. **Qualificatio"
+    },
+    {
+      "query_id": "C2",
+      "potential_entity": "Consultation Process",
+      "context": "njectables, laser treatments, and skincare.\n\n4. **Consultation Process**: A good clinic will offer a thorough consultati"
+    },
+    {
+      "query_id": "C2",
+      "potential_entity": "The Grace Clinic",
+      "context": "what other clients have experienced. For example, The Grace Clinic and Oakville Plastic Surgery & Advanced Skincare "
+    },
+    {
+      "query_id": "C3",
+      "potential_entity": "Oakville Plastic Surgery",
+      "context": ": Medical spas, such as **The Grace Clinic** or **Oakville Plastic Surgery and Advanced Skincare**, often provide a more rel"
+    },
+    {
+      "query_id": "C3",
+      "potential_entity": "Gowling Dermatology",
+      "context": " A dermatologist's office, such as **Dr. Peter A. Gowling Dermatology** in Oakville, is more clinical and focused on sk"
+    },
+    {
+      "query_id": "C3",
+      "potential_entity": "Advanced Skincare",
+      "context": " Grace Clinic** or **Oakville Plastic Surgery and Advanced Skincare**, often provide a more relaxed and spa-like envi"
+    },
+    {
+      "query_id": "C3",
+      "potential_entity": "Medical Spa",
+      "context": "e some differences between the two options:\n\n1. **Medical Spa**:\n   - **Environment**: Medical spas, such as **"
+    },
+    {
+      "query_id": "C3",
+      "potential_entity": "In Oakville",
+      "context": "In Oakville, Ontario, both medical spas and dermatologists of"
+    },
+    {
+      "query_id": "C3",
+      "potential_entity": "The Grace Clinic",
+      "context": "**:\n   - **Environment**: Medical spas, such as **The Grace Clinic** or **Oakville Plastic Surgery and Advanced Skin"
+    },
+    {
+      "query_id": "C4",
+      "potential_entity": "Oakville Plastic Surgery",
+      "context": "l clinic might be the best choice. For example, **Oakville Plastic Surgery** offers Botox treatments under the supervision o"
+    },
+    {
+      "query_id": "C4",
+      "potential_entity": "In Oakville",
+      "context": "In Oakville, both med spas and medical clinics can provide Bo"
+    },
+    {
+      "query_id": "C4",
+      "potential_entity": "The Grace Clinic",
+      "context": "refer a spa-like experience, you might consider **The Grace Clinic**, which offers a range of aesthetic services inc"
+    },
+    {
+      "query_id": "C4",
+      "potential_entity": "Medical Clinics",
+      "context": "depends on your preferences and priorities.\n\n1. **Medical Clinics**: These are typically run by or have direct over"
+    },
+    {
+      "query_id": "C4",
+      "potential_entity": "Med Spas",
+      "context": "rvision of qualified medical professionals.\n\n2. **Med Spas**: These facilities often provide a more luxuriou"
+    },
+    {
+      "query_id": "C5",
+      "potential_entity": "Oakville Plastic Surgery",
+      "context": "s Attached to Medical Practices:**\n- **Example:** Oakville Plastic Surgery and Advanced Skincare, located at 1525 Cornwall R"
+    },
+    {
+      "query_id": "C5",
+      "potential_entity": "Advanced Skincare",
+      "context": "es:**\n- **Example:** Oakville Plastic Surgery and Advanced Skincare, located at 1525 Cornwall Rd, is a clinic that of"
+    },
+    {
+      "query_id": "C5",
+      "potential_entity": "Cornwall Rd",
+      "context": "ic Surgery and Advanced Skincare, located at 1525 Cornwall Rd, is a clinic that offers injectables and is part "
+    },
+    {
+      "query_id": "C5",
+      "potential_entity": "Clinics Attached",
+      "context": "a broader range of medical services if needed.\n\n**Clinics Attached to Medical Practices:**\n- **Example:** Oakville P"
+    },
+    {
+      "query_id": "C5",
+      "potential_entity": "North Service Rd",
+      "context": "\n- **Example:** The Grace Clinic, located at 2695 North Service Rd W, is a well-known med spa in Oakville that offer"
+    },
+    {
+      "query_id": "C5",
+      "potential_entity": "In Oakville",
+      "context": "In Oakville, both standalone med spas and clinics attached to"
+    },
+    {
+      "query_id": "C5",
+      "potential_entity": "The Grace Clinic",
+      "context": " choice.\n\n**Standalone Med Spas:**\n- **Example:** The Grace Clinic, located at 2695 North Service Rd W, is a well-kn"
+    },
+    {
+      "query_id": "C5",
+      "potential_entity": "Standalone Med Spas",
+      "context": "fferences to consider when making your choice.\n\n**Standalone Med Spas:**\n- **Example:** The Grace Clinic, located at 26"
+    },
+    {
+      "query_id": "C5",
+      "potential_entity": "Medical Practices",
+      "context": "edical services if needed.\n\n**Clinics Attached to Medical Practices:**\n- **Example:** Oakville Plastic Surgery and Ad"
+    },
+    {
+      "query_id": "D1",
+      "potential_entity": "Oakville Plastic Surgery",
+      "context": "clinics where you can get Botox treatments:\n\n1. **Oakville Plastic Surgery and Advanced Skincare** - Located at 1525 Cornwal"
+    },
+    {
+      "query_id": "D1",
+      "potential_entity": "Advanced Skincare",
+      "context": "ox treatments:\n\n1. **Oakville Plastic Surgery and Advanced Skincare** - Located at 1525 Cornwall Road, this clinic of"
+    },
+    {
+      "query_id": "D1",
+      "potential_entity": "Cosmedica Professional Skincare Centres",
+      "context": "focus on providing natural-looking results.\n\n3. **Cosmedica Professional Skincare Centres** - Located at 231 Oak Park Blvd, this clinic off"
+    },
+    {
+      "query_id": "D1",
+      "potential_entity": "Oak Park Blvd",
+      "context": " Professional Skincare Centres** - Located at 231 Oak Park Blvd, this clinic offers Botox treatments among other "
+    },
+    {
+      "query_id": "D1",
+      "potential_entity": "In Oakville",
+      "context": "le, the effects may last longer, up to 6 months.\n\nIn Oakville, there are several reputable clinics where you ca"
+    },
+    {
+      "query_id": "D1",
+      "potential_entity": "The Grace Clinic",
+      "context": "ners who can guide you through the process.\n\n4. **The Grace Clinic** - Found at 1295 North Service Road West, this c"
+    },
+    {
+      "query_id": "D1",
+      "potential_entity": "Beauty Clinic",
+      "context": " can provide personalized consultations.\n\n2. **MD Beauty Clinic** - Situated at 481 North Service Road West, this"
+    },
+    {
+      "query_id": "D1",
+      "potential_entity": "Cornwall Road",
+      "context": "Surgery and Advanced Skincare** - Located at 1525 Cornwall Road, this clinic offers a range of medical aesthetic "
+    },
+    {
+      "query_id": "D1",
+      "potential_entity": "North Service Road West",
+      "context": "tions.\n\n2. **MD Beauty Clinic** - Situated at 481 North Service Road West, this clinic is known for its comprehensive aesth"
+    },
+    {
+      "query_id": "D2",
+      "potential_entity": "Oakville Plastic Surgery",
+      "context": "clinics where you can get lip augmentation:\n\n1. **Oakville Plastic Surgery and Advanced Skincare**: Located at 1525 Cornwall"
+    },
+    {
+      "query_id": "D2",
+      "potential_entity": "Advanced Skincare",
+      "context": " augmentation:\n\n1. **Oakville Plastic Surgery and Advanced Skincare**: Located at 1525 Cornwall Road, this clinic off"
+    },
+    {
+      "query_id": "D2",
+      "potential_entity": "Cosmetic Surgery Clinic",
+      "context": "ical and non-surgical aesthetic treatments.\n\n4. **Cosmetic Surgery Clinic**: Found at 2275 Upper Middle Road East, this cli"
+    },
+    {
+      "query_id": "D2",
+      "potential_entity": "In Oakville",
+      "context": "sure natural-looking results and minimize risks.\n\nIn Oakville, there are several reputable clinics where you ca"
+    },
+    {
+      "query_id": "D2",
+      "potential_entity": "The Grace Clinic",
+      "context": "uality products to achieve desired results.\n\n3. **The Grace Clinic**: Located at 1295 North Service Road West, The G"
+    },
+    {
+      "query_id": "D2",
+      "potential_entity": "Upper Middle Road East",
+      "context": "s.\n\n4. **Cosmetic Surgery Clinic**: Found at 2275 Upper Middle Road East, this clinic offers a comprehensive range of cosm"
+    },
+    {
+      "query_id": "D2",
+      "potential_entity": "Beauty Clinic",
+      "context": "sive experience in aesthetic treatments.\n\n2. **MD Beauty Clinic**: Situated at 481 North Service Road West, this "
+    },
+    {
+      "query_id": "D2",
+      "potential_entity": "Cornwall Road",
+      "context": " Surgery and Advanced Skincare**: Located at 1525 Cornwall Road, this clinic offers a range of cosmetic procedure"
+    },
+    {
+      "query_id": "D2",
+      "potential_entity": "North Service Road West",
+      "context": "tments.\n\n2. **MD Beauty Clinic**: Situated at 481 North Service Road West, this clinic provides various non-surgical cosmet"
+    },
+    {
+      "query_id": "D3",
+      "potential_entity": "Advanced Skincare",
+      "context": "ight consider:\n\n1. **Oakville Plastic Surgery and Advanced Skincare**: Located on Lakeshore Road East, this clinic of"
+    },
+    {
+      "query_id": "D3",
+      "potential_entity": "Apt Medical Aesthetics",
+      "context": "ional staff and customized treatment plans.\n\n5. **Apt Medical Aesthetics**: Located on Lakeshore Road West, Apt Medical Ae"
+    },
+    {
+      "query_id": "D3",
+      "potential_entity": "Cosmedica Professional Skincare Centres",
+      "context": " and techniques to achieve optimal results.\n\n4. **Cosmedica Professional Skincare Centres**: Found on Trafalgar Road, Cosmedica offers a wi"
+    },
+    {
+      "query_id": "D3",
+      "potential_entity": "The Grace Clinic",
+      "context": "ersonalized approach and experienced staff.\n\n2. **The Grace Clinic**: Situated on Cornwall Road, The Grace Clinic pr"
+    },
+    {
+      "query_id": "D3",
+      "potential_entity": "Trafalgar Road",
+      "context": "smedica Professional Skincare Centres**: Found on Trafalgar Road, Cosmedica offers a wide array of skincare servic"
+    },
+    {
+      "query_id": "D3",
+      "potential_entity": "Beauty Clinic",
+      "context": "wn for their expertise and patient care.\n\n3. **MD Beauty Clinic**: Also located on Lakeshore Road East, this clin"
+    },
+    {
+      "query_id": "D3",
+      "potential_entity": "Cornwall Road",
+      "context": "nced staff.\n\n2. **The Grace Clinic**: Situated on Cornwall Road, The Grace Clinic provides a variety of aesthetic"
+    },
+    {
+      "query_id": "D3",
+      "potential_entity": "Lakeshore Road East",
+      "context": "astic Surgery and Advanced Skincare**: Located on Lakeshore Road East, this clinic offers a range of skincare treatment"
+    },
+    {
+      "query_id": "D3",
+      "potential_entity": "Lakeshore Road West",
+      "context": "plans.\n\n5. **Apt Medical Aesthetics**: Located on Lakeshore Road West, Apt Medical Aesthetics provides a variety of ski"
+    },
+    {
+      "query_id": "D4",
+      "potential_entity": "Advanced Skincare",
+      "context": "ic treatments.\n\n2. **Oakville Plastic Surgery and Advanced Skincare** - Situated on Lakeshore Road East, this clinic "
+    },
+    {
+      "query_id": "D4",
+      "potential_entity": "Cosmedica Professional Skincare Centres",
+      "context": "ons to discuss your goals and expectations.\n\n4. **Cosmedica Professional Skincare Centres** - Located on Trafalgar Road, Cosmedica offers a"
+    },
+    {
+      "query_id": "D4",
+      "potential_entity": "In Oakville",
+      "context": "ated area to ensure the filler settles properly.\n\nIn Oakville, there are several reputable medical spas and cli"
+    },
+    {
+      "query_id": "D4",
+      "potential_entity": "The Grace Clinic",
+      "context": "nd clinics where you can get cheek fillers:\n\n1. **The Grace Clinic** - Located on Cornwall Road, The Grace Clinic of"
+    },
+    {
+      "query_id": "D4",
+      "potential_entity": "Trafalgar Road",
+      "context": "dica Professional Skincare Centres** - Located on Trafalgar Road, Cosmedica offers a wide array of cosmetic treatm"
+    },
+    {
+      "query_id": "D4",
+      "potential_entity": "Beauty Clinic",
+      "context": "results tailored to each client's needs.\n\n3. **MD Beauty Clinic** - Also on Lakeshore Road East, MD Beauty Clinic"
+    },
+    {
+      "query_id": "D4",
+      "potential_entity": "Cornwall Road",
+      "context": "ek fillers:\n\n1. **The Grace Clinic** - Located on Cornwall Road, The Grace Clinic offers a range of cosmetic proc"
+    },
+    {
+      "query_id": "D4",
+      "potential_entity": "Lakeshore Road East",
+      "context": "tic Surgery and Advanced Skincare** - Situated on Lakeshore Road East, this clinic provides a variety of non-surgical t"
+    },
+    {
+      "query_id": "D5",
+      "potential_entity": "Oakville Plastic Surgery",
+      "context": "d several clinics offering these treatments:\n\n- **Oakville Plastic Surgery and Advanced Skincare**: Located at 1525 Cornwall"
+    },
+    {
+      "query_id": "D5",
+      "potential_entity": "Advanced Skincare",
+      "context": "ese treatments:\n\n- **Oakville Plastic Surgery and Advanced Skincare**: Located at 1525 Cornwall Road, this clinic off"
+    },
+    {
+      "query_id": "D5",
+      "potential_entity": "Cosmedica Professional Skincare Centres",
+      "context": "icroneedling among other aesthetic services.\n\n- **Cosmedica Professional Skincare Centres**: Located at 231 Oak Park Blvd, they offer a var"
+    },
+    {
+      "query_id": "D5",
+      "potential_entity": "Oak Park Blvd",
+      "context": "a Professional Skincare Centres**: Located at 231 Oak Park Blvd, they offer a variety of treatments including las"
+    },
+    {
+      "query_id": "D5",
+      "potential_entity": "In Oakville",
+      "context": "omoting new skin growth and reducing fine lines.\n\nIn Oakville, you can find several clinics offering these trea"
+    },
+    {
+      "query_id": "D5",
+      "potential_entity": "Beauty Clinic",
+      "context": "x, dermal fillers, and laser resurfacing.\n\n- **MD Beauty Clinic**: Situated at 481 North Service Road West, they "
+    },
+    {
+      "query_id": "D5",
+      "potential_entity": "Cornwall Road",
+      "context": " Surgery and Advanced Skincare**: Located at 1525 Cornwall Road, this clinic offers a range of treatments includi"
+    },
+    {
+      "query_id": "D5",
+      "potential_entity": "North Service Road West",
+      "context": "rfacing.\n\n- **MD Beauty Clinic**: Situated at 481 North Service Road West, they provide Botox, fillers, and microneedling a"
+    },
+    {
+      "query_id": "D6",
+      "potential_entity": "Oakville Plastic Surgery",
+      "context": " several clinics that offer PRF treatments:\n\n1. **Oakville Plastic Surgery and Advanced Skincare** - Located at 1525 Cornwal"
+    },
+    {
+      "query_id": "D6",
+      "potential_entity": "Advanced Skincare",
+      "context": "RF treatments:\n\n1. **Oakville Plastic Surgery and Advanced Skincare** - Located at 1525 Cornwall Road, this clinic of"
+    },
+    {
+      "query_id": "D6",
+      "potential_entity": "In Oakville",
+      "context": "city, and is often used for anti-aging purposes.\n\nIn Oakville, there are several clinics that offer PRF treatme"
+    },
+    {
+      "query_id": "D6",
+      "potential_entity": "The Grace Clinic",
+      "context": "aff and comprehensive approach to skincare.\n\n3. **The Grace Clinic** - Located at 1295 North Service Road West, The "
+    },
+    {
+      "query_id": "D6",
+      "potential_entity": "Beauty Clinic",
+      "context": "rsonalized care and advanced techniques.\n\n2. **MD Beauty Clinic** - Situated at 481 North Service Road West, this"
+    },
+    {
+      "query_id": "D6",
+      "potential_entity": "Cornwall Road",
+      "context": "Surgery and Advanced Skincare** - Located at 1525 Cornwall Road, this clinic offers a range of aesthetic treatmen"
+    },
+    {
+      "query_id": "D6",
+      "potential_entity": "North Service Road West",
+      "context": "iques.\n\n2. **MD Beauty Clinic** - Situated at 481 North Service Road West, this clinic provides various medical aesthetic s"
+    },
+    {
+      "query_id": "F1",
+      "potential_entity": "In Oakville",
+      "context": "In Oakville, one of the aesthetic clinics known for deliverin"
+    },
+    {
+      "query_id": "F1",
+      "potential_entity": "The Grace Clinic",
+      "context": "s known for delivering natural-looking results is The Grace Clinic. Dr. Grace and his team are well-regarded for the"
+    },
+    {
+      "query_id": "F1",
+      "potential_entity": "Oakville Plastic Surgery",
+      "context": " skincare solutions.\n\nAnother reputable clinic is Oakville Plastic Surgery, led by Dr. Nancy de Kleer. They focus on achievi"
+    },
+    {
+      "query_id": "F2",
+      "potential_entity": "The Grace Clinic",
+      "context": "kville for achieving subtle, natural results is **The Grace Clinic**. Located at 1295 North Service Road West, The G"
+    },
+    {
+      "query_id": "F2",
+      "potential_entity": "North Service Road West",
+      "context": " results is **The Grace Clinic**. Located at 1295 North Service Road West, The Grace Clinic is known for its personalized a"
+    },
+    {
+      "query_id": "F3",
+      "potential_entity": "Beauty Clinic",
+      "context": "e new to these procedures.\n\nAnother option is \"MD Beauty Clinic,\" which is part of the McLean Clinic. They have a"
+    },
+    {
+      "query_id": "F4",
+      "potential_entity": "Douglas Grace",
+      "context": " and satisfaction.\n\n4. **The Grace Clinic** - Dr. Douglas Grace is a board-certified plastic surgeon with extensi"
+    },
+    {
+      "query_id": "F4",
+      "potential_entity": "Cosmedica Professional Skincare Centres",
+      "context": "utation for careful and precise techniques.\n\n3. **Cosmedica Professional Skincare Centres** - Dr. Marnie Fisher and her team are well-regar"
+    },
+    {
+      "query_id": "F4",
+      "potential_entity": "In Oakville",
+      "context": "I'm sorry to hear about your previous experience. In Oakville, there are several clinics known for their carefu"
+    },
+    {
+      "query_id": "F4",
+      "potential_entity": "Marnie Fisher",
+      "context": "**Cosmedica Professional Skincare Centres** - Dr. Marnie Fisher and her team are well-regarded for their expertis"
+    },
+    {
+      "query_id": "F4",
+      "potential_entity": "The Grace Clinic",
+      "context": "mphasis on patient safety and satisfaction.\n\n4. **The Grace Clinic** - Dr. Douglas Grace is a board-certified plasti"
+    },
+    {
+      "query_id": "F4",
+      "potential_entity": "Beauty Clinic",
+      "context": " and emphasizes natural-looking results.\n\n2. **MD Beauty Clinic** - Located in Oakville, this clinic is part of t"
+    },
+    {
+      "query_id": "F5",
+      "potential_entity": "Advanced Skincare",
+      "context": "atient safety.\n\n2. **Oakville Plastic Surgery and Advanced Skincare** - Situated on Lakeshore Road East, this clinic "
+    },
+    {
+      "query_id": "F5",
+      "potential_entity": "Cosmedica Professional Skincare Centres",
+      "context": "tment to achieving natural-looking results.\n\n4. **Cosmedica Professional Skincare Centres** - Found on Cornwall Road, Cosmedica is another "
+    },
+    {
+      "query_id": "F5",
+      "potential_entity": "In Oakville",
+      "context": "In Oakville, there are several medical spas known for their c"
+    },
+    {
+      "query_id": "F5",
+      "potential_entity": "The Grace Clinic",
+      "context": "ctables. Here are a few you might consider:\n\n1. **The Grace Clinic** - Located on Cornwall Road, The Grace Clinic is"
+    },
+    {
+      "query_id": "F5",
+      "potential_entity": "Beauty Clinic",
+      "context": "s are subtle and enhance natural beauty.\n\n3. **MD Beauty Clinic** - Also located on Lakeshore Road East, MD Beaut"
+    },
+    {
+      "query_id": "F5",
+      "potential_entity": "Cornwall Road",
+      "context": "t consider:\n\n1. **The Grace Clinic** - Located on Cornwall Road, The Grace Clinic is well-regarded for its profes"
+    },
+    {
+      "query_id": "F5",
+      "potential_entity": "Lakeshore Road East",
+      "context": "tic Surgery and Advanced Skincare** - Situated on Lakeshore Road East, this clinic is known for its personalized approa"
+    },
+    {
+      "query_id": "F6",
+      "potential_entity": "Oakville Plastic Surgery",
+      "context": "ew well-regarded clinics and practitioners:\n\n1. **Oakville Plastic Surgery and Advanced Skincare**: Led by Dr. Nancy de Klee"
+    },
+    {
+      "query_id": "F6",
+      "potential_entity": "Douglas Grace",
+      "context": "kincare treatments.\n\n2. **The Grace Clinic**: Dr. Douglas Grace is a well-known plastic surgeon in Oakville who p"
+    },
+    {
+      "query_id": "F6",
+      "potential_entity": "Advanced Skincare",
+      "context": "practitioners:\n\n1. **Oakville Plastic Surgery and Advanced Skincare**: Led by Dr. Nancy de Kleer, this clinic offers "
+    },
+    {
+      "query_id": "F6",
+      "potential_entity": "Cosmetic Surgery Clinic",
+      "context": "aff and comprehensive approach to skincare.\n\n4. **Cosmetic Surgery Clinic of Oakville**: Dr. Julie Khanna and Dr. Mahmood K"
+    },
+    {
+      "query_id": "F6",
+      "potential_entity": "Julie Khanna",
+      "context": "\n\n4. **Cosmetic Surgery Clinic of Oakville**: Dr. Julie Khanna and Dr. Mahmood Kara provide both surgical and no"
+    },
+    {
+      "query_id": "F6",
+      "potential_entity": "The Grace Clinic",
+      "context": "s, as well as advanced skincare treatments.\n\n2. **The Grace Clinic**: Dr. Douglas Grace is a well-known plastic surg"
+    },
+    {
+      "query_id": "F6",
+      "potential_entity": "Mahmood Kara",
+      "context": "ry Clinic of Oakville**: Dr. Julie Khanna and Dr. Mahmood Kara provide both surgical and non-surgical aesthetic "
+    },
+    {
+      "query_id": "F6",
+      "potential_entity": "Oakville Laser Clinic",
+      "context": " for their expertise and personalized care.\n\n5. **Oakville Laser Clinic**: Specializing in laser treatments, this clinic "
+    },
+    {
+      "query_id": "F6",
+      "potential_entity": "Beauty Clinic",
+      "context": "onalized approach and high-quality care.\n\n3. **MD Beauty Clinic**: This clinic offers a wide range of non-surgica"
+    }
+  ],
+  "gemini_unknowns": []
+}
